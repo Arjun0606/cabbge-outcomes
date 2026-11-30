@@ -1,0 +1,51 @@
+# Keeps Hyperliquid's outcome markets while they trade. Hyperliquid keeps every result but none of
+# the prices once an outcome settles; this repository keeps them. Every 5 minutes: each open outcome's
+# best bid and offer, the price it settles on and Cabbge's yardstick; about hourly its trades; each
+# result once known. Public data only: no key, no account, nothing that can trade.
+name: Record outcomes
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: record-outcomes
+  cancel-in-progress: false
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: One snapshot
+        run: node cabbge-bot.mjs --record-outcomes data --once || echo "::warning::No snapshot this time (Hyperliquid did not answer). The next run tries again."
+      - name: What the record says, about hourly
+        run: |
+          made=$( { sed -n 's/^Made \([0-9-]* [0-9:]*\) UTC.*/\1/p' REPORT.md 2>/dev/null || true; } | head -1)
+          last=$(date -u -d "$made" +%s 2>/dev/null || echo 0)
+          if [ -z "$made" ] || [ $(( $(date -u +%s) - last )) -ge 3300 ]; then
+            {
+              echo "# What the record says"
+              echo
+              echo "Made $(date -u '+%Y-%m-%d %H:%M') UTC by \`node cabbge-bot.mjs --outcomes-report data\`. A record is the past, not the future."
+              echo
+              echo '```'
+              node cabbge-bot.mjs --outcomes-report data --out data/report.json || true
+              echo '```'
+            } > REPORT.md
+          fi
+      - name: Keep it
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Outcomes at $(date -u '+%Y-%m-%d %H:%M') UTC"
+          for attempt in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
