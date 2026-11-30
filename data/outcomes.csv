@@ -278,3 +278,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 53552,above,xyz:ANT,102.4,,,no,2026-11-30T18:15:00.000Z,fox,1,,,180,2026-11-30T18:01:12.821Z,"ANT above 102.4 at 18:15 UTC, 30 Nov"
 53550,above,ETH,1643,,,no,2026-11-30T18:15:00.000Z,fox,1,,,180,2026-11-30T18:01:12.821Z,"ETH above 1,643 at 18:15 UTC, 30 Nov"
 53559,above,BTC,58821,,,no,2026-11-30T19:00:00.000Z,skew,2,,,90,2026-11-30T18:01:12.821Z,"BTC above 58,821 at 19:00 UTC, 30 Nov"
+53560,above,BTC,58660,,,no,2026-11-30T18:10:00.000Z,fox,1,,,1,2026-11-30T18:06:08.658Z,"BTC above 58,660 at 18:10 UTC, 30 Nov"
