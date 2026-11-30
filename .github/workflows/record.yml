@@ -62,5 +62,5 @@ jobs:
           wait=$(( (300 - (now - 60) % 300) % 300 ))
           echo "Next run in ${wait}s."
           sleep "$wait"
-          for attempt in 1 2 3; do gh workflow run record.yml --repo "$GITHUB_REPOSITORY" --ref main && exit 0; sleep 10; done
+          for attempt in 1 2 3; do gh workflow run record.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" && exit 0; sleep 10; done
           exit 1

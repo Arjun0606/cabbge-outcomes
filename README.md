@@ -3,7 +3,7 @@
 Hyperliquid's outcome markets (HIP-4) as they trade. Hyperliquid keeps every result for good but none
 of the prices once an outcome settles, so nobody can backtest these markets from its data alone; this
 repository keeps them. Every 5 minutes a GitHub workflow takes one snapshot with Cabbge's runner
-(`cabbge-bot.mjs`, 0.56.1, committed here) and commits it. It reads Hyperliquid's public data only:
+(`cabbge-bot.mjs`, 0.56.2, committed here) and commits it. It reads Hyperliquid's public data only:
 no key, no account, nothing that can trade.
 
 ## What is in `data/`
@@ -37,8 +37,8 @@ rec = cabbge.outcome_record("data")             # every file as rows: pandas.Dat
 `.github/workflows/record.yml`: each run takes one snapshot, commits it, and starts the next run at
 the following 5-minute mark (:01, :06 ... :56), so the record does not depend on GitHub's scheduler,
 which can take a day to start on a new repository and skips runs when it is busy. The schedule is
-there too, as a backstop; at most one run waits at a time, so the two cannot pile up. To stop the
-recording, disable the workflow in the Actions tab. To record on a machine of your own instead:
-`node cabbge-bot.mjs --record-outcomes data`.
+there too, as a backstop; at most one run waits at a time, so the two cannot pile up. This keeps one
+of GitHub's free machines busy around the clock: to stop the recording, disable the workflow in the
+Actions tab. To record on a machine of your own instead: `node cabbge-bot.mjs --record-outcomes data`.
 
 A record is the past, not the future. Nothing here is advice to trade.

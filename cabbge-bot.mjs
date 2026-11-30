@@ -10375,7 +10375,7 @@ async function handleBotMessage(msg, read, backtest, operate, drift, outcomes) {
       return ok({
         protocolVersion: String(params.protocolVersion ?? "2025-06-18"),
         capabilities: { tools: { listChanged: false } },
-        serverInfo: { name: "cabbge-bot", title: "Cabbge bot", version: "0.56.1" },
+        serverInfo: { name: "cabbge-bot", title: "Cabbge bot", version: "0.56.2" },
         instructions: `Reads the trader's Cabbge bot running on this machine. It cannot start, stop or trade.${backtest ? " It can backtest the bot's settings on recorded prices, which places no orders." : ""}${outcomes ? ` It can read Hyperliquid's open outcome markets${outcomes.record ? ", and the recording of them kept on this machine" : ""}.` : ""}`
       });
     case "ping":
@@ -13422,17 +13422,18 @@ var RECORD_WORKFLOW = `# Keeps Hyperliquid's outcome markets while they trade. H
 name: Record outcomes
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "1-56/5 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write # to start the next run (below)
 concurrency:
   group: record-outcomes
   cancel-in-progress: false
 jobs:
   record:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v5
         with:
@@ -13441,7 +13442,7 @@ jobs:
         with:
           node-version: 22
       - name: One snapshot
-        run: node cabbge-bot.mjs --record-outcomes data --once || echo "::warning::No snapshot this time (Hyperliquid did not answer). The next run tries again."
+        run: timeout 240 node cabbge-bot.mjs --record-outcomes data --once || echo "::warning::No snapshot this time (Hyperliquid did not answer). The next run tries again."
       - name: What the record says, about hourly
         run: |
           made=$( { sed -n 's/^Made \\([0-9-]* [0-9:]*\\) UTC.*/\\1/p' REPORT.md 2>/dev/null || true; } | head -1)
@@ -13453,7 +13454,7 @@ jobs:
               echo "Made $(date -u '+%Y-%m-%d %H:%M') UTC by \\\`node cabbge-bot.mjs --outcomes-report data\\\`. A record is the past, not the future."
               echo
               echo '\`\`\`'
-              node cabbge-bot.mjs --outcomes-report data --out data/report.json || true
+              timeout 120 node cabbge-bot.mjs --outcomes-report data --out data/report.json || true
               echo '\`\`\`'
             } > REPORT.md
           fi
@@ -13465,6 +13466,20 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -q -m "Outcomes at $(date -u '+%Y-%m-%d %H:%M') UTC"
           for attempt in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
+      - name: Start the next run, at the next 5-minute mark
+        # GitHub's own schedule (above) may take a day to start on a new repository, or skip runs when it is
+        # busy, so each run also starts the next one. To stop the recording, disable this workflow in the
+        # repository's Actions tab. Extra runs cannot pile up: the concurrency group keeps one waiting at most.
+        if: always()
+        env:
+          GH_TOKEN: \${{ github.token }}
+        run: |
+          now=$(date -u +%s)
+          wait=$(( (300 - (now - 60) % 300) % 300 ))
+          echo "Next run in \${wait}s."
+          sleep "$wait"
+          for attempt in 1 2 3; do gh workflow run record.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" && exit 0; sleep 10; done
           exit 1
 `;
 var RECORD_README = (version2) => `# Hyperliquid's outcome markets, recorded
@@ -13503,9 +13518,12 @@ rec = cabbge.outcome_record("data")             # every file as rows: pandas.Dat
 
 ## How it runs
 
-\`.github/workflows/record.yml\`, every 5 minutes. GitHub starts scheduled runs late when it is busy
-and sometimes skips one; the report allows for that. To record on a machine of your own instead:
-\`node cabbge-bot.mjs --record-outcomes data\`.
+\`.github/workflows/record.yml\`: each run takes one snapshot, commits it, and starts the next run at
+the following 5-minute mark (:01, :06 ... :56), so the record does not depend on GitHub's scheduler,
+which can take a day to start on a new repository and skips runs when it is busy. The schedule is
+there too, as a backstop; at most one run waits at a time, so the two cannot pile up. This keeps one
+of GitHub's free machines busy around the clock: to stop the recording, disable the workflow in the
+Actions tab. To record on a machine of your own instead: \`node cabbge-bot.mjs --record-outcomes data\`.
 
 A record is the past, not the future. Nothing here is advice to trade.
 `;
@@ -14375,7 +14393,7 @@ function statusServer(o) {
 }
 
 // src/runner/cli.ts
-var VERSION = "0.56.1";
+var VERSION = "0.56.2";
 var HELP = `cabbge-bot: Cabbge's bot on your own machine, with pretend money on live Hyperliquid prices.
 
   node cabbge-bot.mjs --settings bot-settings.json [options]
@@ -14433,8 +14451,8 @@ var HELP = `cabbge-bot: Cabbge's bot on your own machine, with pretend money on 
 
   node cabbge-bot.mjs --init-recorder <folder>
                       makes a folder for a GitHub repository that records Hyperliquid's outcome markets by itself:
-                      this runner, and a workflow that takes a snapshot every 5 minutes, commits it, and writes what
-                      the record says about hourly. No key and no secret, so the repository can be public.
+                      this runner, and a workflow that takes a snapshot, commits it, and starts the next run 5 minutes
+                      on, writing what the record says about hourly. No key and no secret, so it can be public.
 
   node cabbge-bot.mjs --outcomes-report <folder> [--edge <points>] [--stake <usd>] [--out <file>]
                       what a recording says: how well the market's prices, and the yardstick, called the results
@@ -14839,7 +14857,8 @@ function initCommand(dir) {
 }
 function initRecorderCommand(dir) {
   initFolder(dir, recorderScaffold(VERSION), [
-    'Next: cd there, "git init", commit, and push it to a new GitHub repository: its workflow takes a snapshot every 5 minutes and commits it to data/.',
+    'Next: cd there, "git init", commit, and push it to a new GitHub repository, then start the "Record outcomes" workflow once from its Actions tab.',
+    "Each run takes a snapshot, commits it to data/, and starts the next run 5 minutes on. To stop it, disable the workflow there.",
     "It holds no key and no secret: public data only, so the repository can be public, which also keeps GitHub's minutes free.",
     "To try one snapshot here first: node cabbge-bot.mjs --record-outcomes data --once"
   ]);
