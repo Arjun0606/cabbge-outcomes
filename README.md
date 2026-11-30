@@ -34,8 +34,11 @@ rec = cabbge.outcome_record("data")             # every file as rows: pandas.Dat
 
 ## How it runs
 
-`.github/workflows/record.yml`, every 5 minutes. GitHub starts scheduled runs late when it is busy
-and sometimes skips one; the report allows for that. To record on a machine of your own instead:
+`.github/workflows/record.yml`: each run takes one snapshot, commits it, and starts the next run at
+the following 5-minute mark (:01, :06 ... :56), so the record does not depend on GitHub's scheduler,
+which can take a day to start on a new repository and skips runs when it is busy. The schedule is
+there too, as a backstop; at most one run waits at a time, so the two cannot pile up. To stop the
+recording, disable the workflow in the Actions tab. To record on a machine of your own instead:
 `node cabbge-bot.mjs --record-outcomes data`.
 
 A record is the past, not the future. Nothing here is advice to trade.
