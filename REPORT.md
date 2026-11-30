@@ -1,11 +1,11 @@
 # What the record says
 
-Made 2026-11-30 22:42 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
+Made 2026-11-30 23:37 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
 
 ```
-Recorded 2026-11-30 12:40 UTC to 2026-11-30 22:41 UTC: 82 snapshots, 522 outcomes seen, 358 settled.
-Scored: 27 settled outcomes in 20 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
-15 minutes before the end, 23 outcomes in 18 events: the market's Brier score 0.138 (0 is perfect; always saying the average scores 0.238); the yardstick's 0.129 against the market's 0.138 on the same 23 outcomes: the yardstick was closer by 0.009, over too few events to judge.
+Recorded 2026-11-30 12:40 UTC to 2026-11-30 23:36 UTC: 93 snapshots, 569 outcomes seen, 405 settled.
+Scored: 29 settled outcomes in 22 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
+15 minutes before the end, 25 outcomes in 20 events: the market's Brier score 0.149 (0 is perfect; always saying the average scores 0.240); the yardstick's 0.140 against the market's 0.149 on the same 25 outcomes: the yardstick was closer by 0.009 (90% range -0.003 to 0.026), so neither is clearly better.
 1 hour before the end, 16 outcomes in 10 events: the market's Brier score 0.067 (0 is perfect; always saying the average scores 0.215); the yardstick's 0.067 against the market's 0.067 on the same 16 outcomes: the yardstick was closer by 0.000, over too few events to judge.
 1 hour before the end, when the market said:
   90% to 100%, it happened 100% of the time (8 outcomes, 97% said on average)
