@@ -3,7 +3,7 @@
 Hyperliquid's outcome markets (HIP-4) as they trade. Hyperliquid keeps every result for good but none
 of the prices once an outcome settles, so nobody can backtest these markets from its data alone; this
 repository keeps them. Every 5 minutes a GitHub workflow takes one snapshot with Cabbge's runner
-(`cabbge-bot.mjs`, 0.56.0, committed here) and commits it. It reads Hyperliquid's public data only:
+(`cabbge-bot.mjs`, 0.56.1, committed here) and commits it. It reads Hyperliquid's public data only:
 no key, no account, nothing that can trade.
 
 ## What is in `data/`

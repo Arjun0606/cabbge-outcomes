@@ -9803,7 +9803,7 @@ function describeOutcomeReport(r) {
   ];
   if (!r.scored) {
     lines.push(
-      r.settled ? `None of the settled outcomes had a real market (a bid and an offer under ${MAX_SPREAD * 100} points apart) at the moments measured: ${HORIZONS.map(horizonText).join(", ")} before the end. Nothing to score yet; leave the recorder running.` : "Nothing recorded has settled yet. Hyperliquid's own daily outcomes end at 06:00 UTC each day: leave the recorder running past one."
+      r.settled ? `None of the settled outcomes had a real market (a bid and an offer under ${MAX_SPREAD * 100} points apart) at the moments measured: ${HORIZONS.map(horizonText).join(", ")} before the end. Nothing to score yet; leave the recorder running.` : "Nothing recorded has settled yet: leave the recorder running. Many outcomes end within the hour, and Hyperliquid's own daily ones at 06:00 UTC."
     );
     return lines.join("\n");
   }
@@ -10375,7 +10375,7 @@ async function handleBotMessage(msg, read, backtest, operate, drift, outcomes) {
       return ok({
         protocolVersion: String(params.protocolVersion ?? "2025-06-18"),
         capabilities: { tools: { listChanged: false } },
-        serverInfo: { name: "cabbge-bot", title: "Cabbge bot", version: "0.56.0" },
+        serverInfo: { name: "cabbge-bot", title: "Cabbge bot", version: "0.56.1" },
         instructions: `Reads the trader's Cabbge bot running on this machine. It cannot start, stop or trade.${backtest ? " It can backtest the bot's settings on recorded prices, which places no orders." : ""}${outcomes ? ` It can read Hyperliquid's open outcome markets${outcomes.record ? ", and the recording of them kept on this machine" : ""}.` : ""}`
       });
     case "ping":
@@ -13434,10 +13434,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 1
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
       - name: One snapshot
@@ -14375,7 +14375,7 @@ function statusServer(o) {
 }
 
 // src/runner/cli.ts
-var VERSION = "0.56.0";
+var VERSION = "0.56.1";
 var HELP = `cabbge-bot: Cabbge's bot on your own machine, with pretend money on live Hyperliquid prices.
 
   node cabbge-bot.mjs --settings bot-settings.json [options]
