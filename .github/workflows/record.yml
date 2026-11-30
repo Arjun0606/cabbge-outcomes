@@ -9,13 +9,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write # to start the next run (below)
 concurrency:
   group: record-outcomes
   cancel-in-progress: false
 jobs:
   record:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v5
         with:
@@ -24,7 +25,7 @@ jobs:
         with:
           node-version: 22
       - name: One snapshot
-        run: node cabbge-bot.mjs --record-outcomes data --once || echo "::warning::No snapshot this time (Hyperliquid did not answer). The next run tries again."
+        run: timeout 240 node cabbge-bot.mjs --record-outcomes data --once || echo "::warning::No snapshot this time (Hyperliquid did not answer). The next run tries again."
       - name: What the record says, about hourly
         run: |
           made=$( { sed -n 's/^Made \([0-9-]* [0-9:]*\) UTC.*/\1/p' REPORT.md 2>/dev/null || true; } | head -1)
@@ -36,7 +37,7 @@ jobs:
               echo "Made $(date -u '+%Y-%m-%d %H:%M') UTC by \`node cabbge-bot.mjs --outcomes-report data\`. A record is the past, not the future."
               echo
               echo '```'
-              node cabbge-bot.mjs --outcomes-report data --out data/report.json || true
+              timeout 120 node cabbge-bot.mjs --outcomes-report data --out data/report.json || true
               echo '```'
             } > REPORT.md
           fi
@@ -48,4 +49,18 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -q -m "Outcomes at $(date -u '+%Y-%m-%d %H:%M') UTC"
           for attempt in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
+      - name: Start the next run, at the next 5-minute mark
+        # GitHub's own schedule (above) may take a day to start on a new repository, or skip runs when it is
+        # busy, so each run also starts the next one. To stop the recording, disable this workflow in the
+        # repository's Actions tab. Extra runs cannot pile up: the concurrency group keeps one waiting at most.
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          now=$(date -u +%s)
+          wait=$(( (300 - (now - 60) % 300) % 300 ))
+          echo "Next run in ${wait}s."
+          sleep "$wait"
+          for attempt in 1 2 3; do gh workflow run record.yml --repo "$GITHUB_REPOSITORY" --ref main && exit 0; sleep 10; done
           exit 1
