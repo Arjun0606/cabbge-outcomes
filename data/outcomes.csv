@@ -871,3 +871,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 54151,above,ETH,1697.8,,,no,2026-12-01T05:30:00.000Z,out,2,,,60,2026-12-01T05:16:14.188Z,"ETH above 1,697.8 at 05:30 UTC, 1 Dec"
 54146,above,xyz:ANT,103.75,,,no,2026-12-01T05:30:00.000Z,fox,1,,,180,2026-12-01T05:16:14.188Z,"ANT above 103.75 at 05:30 UTC, 1 Dec"
 54145,above,BTC,60550,,,no,2026-12-01T05:30:00.000Z,fox,1,,,1,2026-12-01T05:16:14.188Z,"BTC above 60,550 at 05:30 UTC, 1 Dec"
+54153,above,BTC,60650,,,no,2026-12-01T05:25:00.000Z,fox,1,,,1,2026-12-01T05:21:11.755Z,"BTC above 60,650 at 05:25 UTC, 1 Dec"
