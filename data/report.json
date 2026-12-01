@@ -1,32 +1,32 @@
 {
   "from": 1796042418344,
-  "to": 1796114770695,
-  "snapshots": 203,
-  "quoteRows": 31329,
-  "outcomes": 1054,
-  "settled": 884,
-  "scored": 63,
-  "events": 43,
-  "unquoted": 147,
+  "to": 1796118075334,
+  "snapshots": 214,
+  "quoteRows": 33001,
+  "outcomes": 1093,
+  "settled": 924,
+  "scored": 65,
+  "events": 45,
+  "unquoted": 152,
   "unscored": 7,
   "horizons": [
     {
       "horizon": 900000,
-      "n": 55,
-      "events": 38,
-      "brierMarket": 0.11705447606090912,
-      "brierBase": 0.24925619834710772,
-      "logLossMarket": 0.33417622728225915,
+      "n": 57,
+      "events": 40,
+      "brierMarket": 0.11494376670131583,
+      "brierBase": 0.24930747922437688,
+      "logLossMarket": 0.3306289827398477,
       "paired": {
-        "n": 55,
-        "events": 38,
-        "brierMarket": 0.11705447606090912,
-        "brierFair": 0.10797233903818183,
-        "logLossFair": 0.3018133056877668,
-        "fairMinusMarket": -0.00908213702272727,
+        "n": 57,
+        "events": 40,
+        "brierMarket": 0.11494376670131583,
+        "brierFair": 0.10750728444912283,
+        "logLossFair": 0.3034495068578414,
+        "fairMinusMarket": -0.007436482252192979,
         "range": [
-          -0.0225051728164634,
-          0.0012048601018181768
+          -0.020545844729761894,
+          0.0033332121415254224
         ]
       },
       "bins": [
@@ -54,9 +54,9 @@
         {
           "from": 0.3,
           "to": 0.4,
-          "n": 2,
-          "said": 0.3581725,
-          "happened": 0.5
+          "n": 3,
+          "said": 0.34936833333333334,
+          "happened": 0.3333333333333333
         },
         {
           "from": 0.4,
@@ -89,8 +89,8 @@
         {
           "from": 0.9,
           "to": 1,
-          "n": 15,
-          "said": 0.9862823333333335,
+          "n": 16,
+          "said": 0.9833206250000002,
           "happened": 1
         }
       ]
@@ -208,8 +208,8 @@
   "gap": [
     {
       "horizon": 900000,
-      "signals": 8,
-      "thin": 3,
+      "signals": 9,
+      "thin": 4,
       "trades": 5,
       "won": 3,
       "staked": 50,
