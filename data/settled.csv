@@ -995,3 +995,4 @@ id,expiry_utc,seen_utc,settle_fraction,settle_price,cabbge_reading,details
 54424,2026-12-01T11:00:00.000Z,2026-12-01T11:01:09.984Z,1,,,template
 54423,2026-12-01T11:00:00.000Z,2026-12-01T11:01:09.984Z,1,,,template
 54433,2026-12-01T11:00:00.000Z,2026-12-01T11:01:09.984Z,1,,,template
+54441,2026-12-01T11:05:00.000Z,2026-12-01T11:06:10.600Z,1,,,template
