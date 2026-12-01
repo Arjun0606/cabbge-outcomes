@@ -1,40 +1,40 @@
 {
   "from": 1796042418344,
-  "to": 1796088369519,
-  "snapshots": 115,
-  "quoteRows": 17998,
-  "outcomes": 675,
-  "settled": 508,
-  "scored": 46,
-  "events": 27,
-  "unquoted": 70,
+  "to": 1796091672708,
+  "snapshots": 126,
+  "quoteRows": 19629,
+  "outcomes": 722,
+  "settled": 555,
+  "scored": 48,
+  "events": 29,
+  "unquoted": 75,
   "unscored": 7,
   "horizons": [
     {
       "horizon": 900000,
-      "n": 41,
-      "events": 25,
-      "brierMarket": 0.0919285352323171,
-      "brierBase": 0.24271267102914917,
-      "logLossMarket": 0.2593312027532927,
+      "n": 43,
+      "events": 27,
+      "brierMarket": 0.0947949031284884,
+      "brierBase": 0.23904813412655498,
+      "logLossMarket": 0.2675100228166727,
       "paired": {
-        "n": 41,
-        "events": 25,
-        "brierMarket": 0.0919285352323171,
-        "brierFair": 0.08801269479024391,
-        "logLossFair": 0.2461324213066455,
-        "fairMinusMarket": -0.00391584044207317,
+        "n": 43,
+        "events": 27,
+        "brierMarket": 0.0947949031284884,
+        "brierFair": 0.09172359504418606,
+        "logLossFair": 0.2581772242342754,
+        "fairMinusMarket": -0.003071308084302326,
         "range": [
-          -0.015482898705813949,
-          0.004288348073717951
+          -0.013474618604687487,
+          0.00559490712702702
         ]
       },
       "bins": [
         {
           "from": 0,
           "to": 0.1,
-          "n": 20,
-          "said": 0.012269500000000001,
+          "n": 21,
+          "said": 0.015010000000000003,
           "happened": 0
         },
         {
@@ -57,6 +57,13 @@
           "n": 1,
           "said": 0.479135,
           "happened": 1
+        },
+        {
+          "from": 0.5,
+          "to": 0.6,
+          "n": 1,
+          "said": 0.54976,
+          "happened": 0
         },
         {
           "from": 0.6,
@@ -173,8 +180,8 @@
   "gap": [
     {
       "horizon": 900000,
-      "signals": 3,
-      "thin": 0,
+      "signals": 4,
+      "thin": 1,
       "trades": 3,
       "won": 2,
       "staked": 30,
