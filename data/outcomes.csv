@@ -609,3 +609,8 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 53885,above,BTC,59515,,,no,2026-12-01T00:30:00.000Z,out,2,,,60,2026-12-01T00:16:10.119Z,"BTC above 59,515 at 00:30 UTC, 1 Dec"
 53890,above,BTC,59430,,,no,2026-12-01T00:25:00.000Z,fox,1,,,1,2026-12-01T00:21:09.640Z,"BTC above 59,430 at 00:25 UTC, 1 Dec"
 53889,touch,HYPE,70,,,,2027-01-01T00:00:00.000Z,out,2,,,3,2026-12-01T00:21:09.640Z,"HYPE touches 70 before 00:00 UTC, 1 Jan"
+53894,above,BTC,59410,,,no,2026-12-01T00:30:00.000Z,fox,1,,,1,2026-12-01T00:26:09.427Z,"BTC above 59,410 at 00:30 UTC, 1 Dec"
+53891,touch,HYPE,75,,,,2027-01-01T00:00:00.000Z,out,2,,,3,2026-12-01T00:26:09.427Z,"HYPE touches 75 before 00:00 UTC, 1 Jan"
+53892,touch,HYPE,80,,,,2027-01-01T00:00:00.000Z,out,2,,,3,2026-12-01T00:26:09.427Z,"HYPE touches 80 before 00:00 UTC, 1 Jan"
+53893,touch,HYPE,65,,,,2027-01-01T00:00:00.000Z,out,2,,,3,2026-12-01T00:26:09.427Z,"HYPE touches 65 before 00:00 UTC, 1 Jan"
+53895,touch,HYPE,60,,,,2027-01-01T00:00:00.000Z,out,2,,,3,2026-12-01T00:26:09.427Z,"HYPE touches 60 before 00:00 UTC, 1 Jan"
