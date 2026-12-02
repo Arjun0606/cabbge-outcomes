@@ -1,11 +1,11 @@
 # What the record says
 
-Made 2026-12-02 06:47 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
+Made 2026-12-02 07:42 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
 
 ```
-Recorded 2026-11-30 12:40 UTC to 2026-12-02 06:46 UTC: 466 snapshots, 2,148 outcomes seen, 1,996 settled.
-Scored: 124 settled outcomes in 99 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
-15 minutes before the end, 109 outcomes in 89 events: the market's Brier score 0.129 (0 is perfect; always saying the average scores 0.248); the yardstick's 0.129 against the market's 0.129 on the same 109 outcomes: the market was closer by 0.001 (90% range -0.009 to 0.011), so neither is clearly better.
+Recorded 2026-11-30 12:40 UTC to 2026-12-02 07:41 UTC: 477 snapshots, 2,187 outcomes seen, 2,036 settled.
+Scored: 126 settled outcomes in 101 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
+15 minutes before the end, 111 outcomes in 91 events: the market's Brier score 0.129 (0 is perfect; always saying the average scores 0.248); the yardstick's 0.130 against the market's 0.129 on the same 111 outcomes: the market was closer by 0.001 (90% range -0.009 to 0.010), so neither is clearly better.
 1 hour before the end, 52 outcomes in 33 events: the market's Brier score 0.030 (0 is perfect; always saying the average scores 0.247); the yardstick's 0.030 against the market's 0.030 on the same 52 outcomes: the market was closer by 0.000 (90% range -0.002 to 0.002), so neither is clearly better.
 6 hours before the end, 33 outcomes in 23 events: the market's Brier score 0.077 (0 is perfect; always saying the average scores 0.244); the yardstick's 0.074 against the market's 0.077 on the same 33 outcomes: the yardstick was closer by 0.003 (90% range -0.003 to 0.012), so neither is clearly better.
 1 hour before the end, when the market said:
