@@ -2136,3 +2136,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 55427,above,xyz:SKHX,971.56,,,no,2026-12-03T06:30:00.000Z,out,2,,,60,2026-12-02T06:31:10.426Z,"SKHX above 971.56 at 06:30 UTC, 3 Dec"
 55424,above,xyz:CL,87,,,no,2026-12-02T06:45:00.000Z,fox,1,,,1,2026-12-02T06:31:10.426Z,"CL above 87 at 06:45 UTC, 2 Dec"
 55423,above,xyz:ANT,107.25,,,no,2026-12-02T06:45:00.000Z,fox,1,,,180,2026-12-02T06:31:10.426Z,"ANT above 107.25 at 06:45 UTC, 2 Dec"
+55431,above,BTC,59850,,,no,2026-12-02T06:40:00.000Z,fox,1,,,1,2026-12-02T06:36:11.291Z,"BTC above 59,850 at 06:40 UTC, 2 Dec"
