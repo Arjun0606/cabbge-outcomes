@@ -1,11 +1,11 @@
 # What the record says
 
-Made 2026-12-02 19:37 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
+Made 2026-12-02 20:32 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
 
 ```
-Recorded 2026-11-30 12:40 UTC to 2026-12-02 19:36 UTC: 620 snapshots, 2,791 outcomes seen, 2,626 settled.
-Scored: 151 settled outcomes in 126 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
-15 minutes before the end, 135 outcomes in 115 events: the market's Brier score 0.140 (0 is perfect; always saying the average scores 0.245); the yardstick's 0.138 against the market's 0.140 on the same 135 outcomes: the yardstick was closer by 0.003 (90% range -0.006 to 0.012), so neither is clearly better.
+Recorded 2026-11-30 12:40 UTC to 2026-12-02 20:31 UTC: 631 snapshots, 2,842 outcomes seen, 2,676 settled.
+Scored: 152 settled outcomes in 127 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
+15 minutes before the end, 136 outcomes in 116 events: the market's Brier score 0.139 (0 is perfect; always saying the average scores 0.246); the yardstick's 0.137 against the market's 0.139 on the same 136 outcomes: the yardstick was closer by 0.003 (90% range -0.006 to 0.011), so neither is clearly better.
 1 hour before the end, 55 outcomes in 36 events: the market's Brier score 0.042 (0 is perfect; always saying the average scores 0.246); the yardstick's 0.042 against the market's 0.042 on the same 55 outcomes: the yardstick was closer by 0.000 (90% range -0.002 to 0.003), so neither is clearly better.
 6 hours before the end, 33 outcomes in 23 events: the market's Brier score 0.077 (0 is perfect; always saying the average scores 0.244); the yardstick's 0.074 against the market's 0.077 on the same 33 outcomes: the yardstick was closer by 0.003 (90% range -0.003 to 0.012), so neither is clearly better.
 1 hour before the end, when the market said:
