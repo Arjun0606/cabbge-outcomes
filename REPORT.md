@@ -1,11 +1,11 @@
 # What the record says
 
-Made 2026-12-02 03:07 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
+Made 2026-12-02 04:02 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
 
 ```
-Recorded 2026-11-30 12:40 UTC to 2026-12-02 03:06 UTC: 422 snapshots, 1,961 outcomes seen, 1,809 settled.
-Scored: 113 settled outcomes in 89 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
-15 minutes before the end, 99 outcomes in 80 events: the market's Brier score 0.125 (0 is perfect; always saying the average scores 0.249); the yardstick's 0.125 against the market's 0.125 on the same 99 outcomes: the market was closer by 0.001 (90% range -0.009 to 0.012), so neither is clearly better.
+Recorded 2026-11-30 12:40 UTC to 2026-12-02 04:01 UTC: 433 snapshots, 2,007 outcomes seen, 1,859 settled.
+Scored: 115 settled outcomes in 91 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
+15 minutes before the end, 101 outcomes in 82 events: the market's Brier score 0.130 (0 is perfect; always saying the average scores 0.249); the yardstick's 0.132 against the market's 0.130 on the same 101 outcomes: the market was closer by 0.001 (90% range -0.009 to 0.012), so neither is clearly better.
 1 hour before the end, 47 outcomes in 28 events: the market's Brier score 0.033 (0 is perfect; always saying the average scores 0.249); the yardstick's 0.033 against the market's 0.033 on the same 47 outcomes: the yardstick was closer by 0.000 (90% range -0.002 to 0.003), so neither is clearly better.
 6 hours before the end, 28 outcomes in 18 events: the market's Brier score 0.088 (0 is perfect; always saying the average scores 0.249); the yardstick's 0.083 against the market's 0.088 on the same 28 outcomes: the yardstick was closer by 0.004, over too few events to judge.
 1 hour before the end, when the market said:
