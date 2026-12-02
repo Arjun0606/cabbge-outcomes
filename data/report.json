@@ -1,32 +1,32 @@
 {
   "from": 1796042418344,
-  "to": 1796210471006,
-  "snapshots": 521,
-  "quoteRows": 79096,
-  "outcomes": 2377,
-  "settled": 2226,
-  "scored": 135,
-  "events": 110,
-  "unquoted": 390,
+  "to": 1796213770817,
+  "snapshots": 532,
+  "quoteRows": 80756,
+  "outcomes": 2427,
+  "settled": 2276,
+  "scored": 137,
+  "events": 112,
+  "unquoted": 401,
   "unscored": 14,
   "horizons": [
     {
       "horizon": 900000,
-      "n": 120,
-      "events": 100,
-      "brierMarket": 0.14229624728374998,
-      "brierBase": 0.24659722222222227,
-      "logLossMarket": 0.4212955900121853,
+      "n": 122,
+      "events": 102,
+      "brierMarket": 0.1432514410057377,
+      "brierBase": 0.24758129535071266,
+      "logLossMarket": 0.4228483870026825,
       "paired": {
-        "n": 120,
-        "events": 100,
-        "brierMarket": 0.14229624728374998,
-        "brierFair": 0.1394324471775,
-        "logLossFair": 0.4123991817633381,
-        "fairMinusMarket": -0.0028638001062499968,
+        "n": 122,
+        "events": 102,
+        "brierMarket": 0.1432514410057377,
+        "brierFair": 0.14087233375245903,
+        "logLossFair": 0.41555742211009583,
+        "fairMinusMarket": -0.002379107253278686,
         "range": [
-          -0.012919769243799997,
-          0.007166848753893445
+          -0.011573146322268902,
+          0.007513244568799996
         ]
       },
       "bins": [
@@ -54,9 +54,9 @@
         {
           "from": 0.3,
           "to": 0.4,
-          "n": 5,
-          "said": 0.359036,
-          "happened": 0.4
+          "n": 6,
+          "said": 0.3604258333333334,
+          "happened": 0.5
         },
         {
           "from": 0.4,
@@ -96,9 +96,9 @@
         {
           "from": 0.9,
           "to": 1,
-          "n": 30,
-          "said": 0.9676548333333337,
-          "happened": 0.9333333333333333
+          "n": 31,
+          "said": 0.9677241935483875,
+          "happened": 0.9354838709677419
         }
       ]
     },
@@ -271,8 +271,8 @@
   "gap": [
     {
       "horizon": 900000,
-      "signals": 34,
-      "thin": 16,
+      "signals": 35,
+      "thin": 17,
       "trades": 18,
       "won": 9,
       "staked": 180,
