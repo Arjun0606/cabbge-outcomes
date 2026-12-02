@@ -1,12 +1,12 @@
 # What the record says
 
-Made 2026-12-02 16:52 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
+Made 2026-12-02 17:47 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
 
 ```
-Recorded 2026-11-30 12:40 UTC to 2026-12-02 16:51 UTC: 587 snapshots, 2,645 outcomes seen, 2,494 settled.
-Scored: 145 settled outcomes in 120 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
-15 minutes before the end, 130 outcomes in 110 events: the market's Brier score 0.142 (0 is perfect; always saying the average scores 0.245); the yardstick's 0.139 against the market's 0.142 on the same 130 outcomes: the yardstick was closer by 0.003 (90% range -0.005 to 0.013), so neither is clearly better.
-1 hour before the end, 54 outcomes in 35 events: the market's Brier score 0.038 (0 is perfect; always saying the average scores 0.247); the yardstick's 0.039 against the market's 0.038 on the same 54 outcomes: the market was closer by 0.000 (90% range -0.002 to 0.003), so neither is clearly better.
+Recorded 2026-11-30 12:40 UTC to 2026-12-02 17:46 UTC: 598 snapshots, 2,691 outcomes seen, 2,541 settled.
+Scored: 147 settled outcomes in 122 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
+15 minutes before the end, 131 outcomes in 111 events: the market's Brier score 0.143 (0 is perfect; always saying the average scores 0.246); the yardstick's 0.140 against the market's 0.143 on the same 131 outcomes: the yardstick was closer by 0.003 (90% range -0.006 to 0.013), so neither is clearly better.
+1 hour before the end, 55 outcomes in 36 events: the market's Brier score 0.042 (0 is perfect; always saying the average scores 0.246); the yardstick's 0.042 against the market's 0.042 on the same 55 outcomes: the yardstick was closer by 0.000 (90% range -0.002 to 0.003), so neither is clearly better.
 6 hours before the end, 33 outcomes in 23 events: the market's Brier score 0.077 (0 is perfect; always saying the average scores 0.244); the yardstick's 0.074 against the market's 0.077 on the same 33 outcomes: the yardstick was closer by 0.003 (90% range -0.003 to 0.012), so neither is clearly better.
 1 hour before the end, when the market said:
   0% to 10%, it happened 0% of the time (26 outcomes, 2% said on average)
