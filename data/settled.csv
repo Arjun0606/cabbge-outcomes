@@ -1939,3 +1939,4 @@ id,expiry_utc,seen_utc,settle_fraction,settle_price,cabbge_reading,details
 55371,2026-12-02T05:45:00.000Z,2026-12-02T05:46:11.689Z,0,,,template
 55373,2026-12-02T05:45:00.000Z,2026-12-02T05:46:11.689Z,0,,,template
 55375,2026-12-02T05:45:00.000Z,2026-12-02T05:46:11.689Z,1,,,template
+55380,2026-12-02T05:50:00.000Z,2026-12-02T05:51:11.423Z,0,,,template
