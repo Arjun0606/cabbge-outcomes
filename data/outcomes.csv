@@ -3140,3 +3140,8 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 56466,above,BTC,59458.11,,,no,2026-12-03T02:15:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-03T02:01:11.909Z,"BTC above 59,458.11 at 02:15 UTC, 3 Dec (Chainlink)"
 56464,above,BTC,59513,,,no,2026-12-03T02:15:00.000Z,out,2,,,60,2026-12-03T02:01:11.909Z,"BTC above 59,513 at 02:15 UTC, 3 Dec"
 56458,above,ETH,1668,,,no,2026-12-03T02:15:00.000Z,fox,1,,,180,2026-12-03T02:01:11.909Z,"ETH above 1,668 at 02:15 UTC, 3 Dec"
+56471,above,BTC,59620,,,no,2026-12-03T02:10:00.000Z,fox,1,,,1,2026-12-03T02:06:10.681Z,"BTC above 59,620 at 02:10 UTC, 3 Dec"
+56467,above,BTC,59514,,,no,2026-12-03T03:00:00.000Z,skew,2,,,90,2026-12-03T02:06:10.681Z,"BTC above 59,514 at 03:00 UTC, 3 Dec"
+56468,range,BTC,,59000,60000,,2026-12-03T03:00:00.000Z,skew,2,,,90,2026-12-03T02:06:10.681Z,"BTC between 59,000 and 60,000 at 03:00 UTC, 3 Dec"
+56469,range,BTC,,60000,61000,,2026-12-03T03:00:00.000Z,skew,2,,,90,2026-12-03T02:06:10.681Z,"BTC between 60,000 and 61,000 at 03:00 UTC, 3 Dec"
+56470,range,BTC,,58000,59000,,2026-12-03T03:00:00.000Z,skew,2,,,90,2026-12-03T02:06:10.681Z,"BTC between 58,000 and 59,000 at 03:00 UTC, 3 Dec"
