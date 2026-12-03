@@ -3979,3 +3979,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 57370,touch,HYPE,60,,,,2027-01-01T00:00:00.000Z,out,2,,,3,2026-12-03T17:31:15.272Z,"HYPE touches 60 before 00:00 UTC, 1 Jan"
 57369,above,ETH,1611,,,no,2026-12-03T17:45:00.000Z,fox,1,,,180,2026-12-03T17:31:15.272Z,"ETH above 1,611 at 17:45 UTC, 3 Dec"
 57379,above,BTC,53390,,,no,2026-12-03T17:40:00.000Z,fox,1,,,1,2026-12-03T17:36:10.724Z,"BTC above 53,390 at 17:40 UTC, 3 Dec"
+57380,above,BTC,53190,,,no,2026-12-03T17:45:00.000Z,fox,1,,,1,2026-12-03T17:41:11.562Z,"BTC above 53,190 at 17:45 UTC, 3 Dec"
