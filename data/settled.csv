@@ -2920,3 +2920,4 @@ id,expiry_utc,seen_utc,settle_fraction,settle_price,cabbge_reading,details
 56389,2026-12-03T00:45:00.000Z,2026-12-03T00:46:11.305Z,1,,,template
 56392,2026-12-03T00:45:00.000Z,2026-12-03T00:46:11.305Z,1,,,template
 56397,2026-12-03T00:50:00.000Z,2026-12-03T00:51:12.604Z,0,,,template
+56402,2026-12-03T00:55:00.000Z,2026-12-03T00:56:22.212Z,0,,,template
