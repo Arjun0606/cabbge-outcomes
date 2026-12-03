@@ -1,24 +1,24 @@
 # What the record says
 
-Made 2026-12-03 06:37 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
+Made 2026-12-03 07:32 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
 
 ```
-Recorded 2026-11-30 12:40 UTC to 2026-12-03 06:36 UTC: 752 snapshots, 3,386 outcomes seen, 3,229 settled.
-Scored: 194 settled outcomes in 160 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
-15 minutes before the end, 170 outcomes in 143 events: the market's Brier score 0.124 (0 is perfect; always saying the average scores 0.248); the yardstick's 0.123 against the market's 0.124 on the same 170 outcomes: the yardstick was closer by 0.001 (90% range -0.008 to 0.009), so neither is clearly better.
-1 hour before the end, 74 outcomes in 49 events: the market's Brier score 0.040 (0 is perfect; always saying the average scores 0.248); the yardstick's 0.040 against the market's 0.040 on the same 74 outcomes: the yardstick was closer by 0.001 (90% range -0.001 to 0.003), so neither is clearly better.
+Recorded 2026-11-30 12:40 UTC to 2026-12-03 07:31 UTC: 763 snapshots, 3,436 outcomes seen, 3,279 settled.
+Scored: 196 settled outcomes in 162 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
+15 minutes before the end, 171 outcomes in 144 events: the market's Brier score 0.127 (0 is perfect; always saying the average scores 0.248); the yardstick's 0.128 against the market's 0.127 on the same 171 outcomes: the market was closer by 0.001 (90% range -0.008 to 0.009), so neither is clearly better.
+1 hour before the end, 75 outcomes in 50 events: the market's Brier score 0.043 (0 is perfect; always saying the average scores 0.249); the yardstick's 0.043 against the market's 0.043 on the same 75 outcomes: the yardstick was closer by 0.000 (90% range -0.002 to 0.002), so neither is clearly better.
 6 hours before the end, 55 outcomes in 39 events: the market's Brier score 0.078 (0 is perfect; always saying the average scores 0.250); the yardstick's 0.073 against the market's 0.078 on the same 55 outcomes: the yardstick was closer by 0.004 (90% range -0.000 to 0.010), so neither is clearly better.
 24 hours before the end, 6 outcomes in 2 events: the market's Brier score 0.001 (0 is perfect; always saying the average scores 0.000); the yardstick's 0.001 against the market's 0.001 on the same 6 outcomes: the market was closer by 0.000, over too few events to judge.
 1 hour before the end, when the market said:
   0% to 10%, it happened 0% of the time (32 outcomes, 2% said on average)
   90% to 100%, it happened 100% of the time (29 outcomes, 97% said on average)
 Buying whichever side the yardstick called at least 5 points cheaper than its best offer, $10 a time, held to the end, after Cabbge's fee and Hyperliquid's settlement fee:
-  15 minutes before the end: 28 trades, 12 paid, $49.56 on $280.00 (+17.7%; 90% range -32.1% to +70.7%). 24 more signals had too little at the best offer.
+  15 minutes before the end: 29 trades, 12 paid, $39.56 on $290.00 (+13.6%; 90% range -32.8% to +69.7%). 24 more signals had too little at the best offer.
   1 hour before the end: 1 trade, 0 paid, -$10.00 on $10.00 (-100.0%). 1 more signal had too little at the best offer.
   6 hours before the end: 3 trades, 3 paid, $39.38 on $30.00 (+131.3%; 90% range +17.2% to +245.3%).
 4 moments were tried: the best of them looks better than it is. The yardstick is a driftless walk at the last week's volatility; it knows nothing of news, funding or the settling window. A gap is a question, not a trade.
 Cabbge's reading of the rules gave Hyperliquid's own result on all 21 outcomes where Hyperliquid said the settling price.
-55 settled ranges not scored: a range pays in proportion, not all or nothing.
+58 settled ranges not scored: a range pays in proportion, not all or nothing.
 
 The whole report, with every trade of the gap rule: data/report.json
 ```
