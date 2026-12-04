@@ -5191,3 +5191,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 58594,above,HYPE,61.677,,,no,2026-12-04T15:45:00.000Z,out,2,,,60,2026-12-04T15:31:12.088Z,"HYPE above 61.677 at 15:45 UTC, 4 Dec"
 58587,above,ETH,1557,,,no,2026-12-04T15:45:00.000Z,fox,1,,,180,2026-12-04T15:31:12.088Z,"ETH above 1,557 at 15:45 UTC, 4 Dec"
 58596,above,BTC,50750,,,no,2026-12-04T15:40:00.000Z,fox,1,,,1,2026-12-04T15:36:13.908Z,"BTC above 50,750 at 15:40 UTC, 4 Dec"
+58597,above,BTC,51010,,,no,2026-12-04T15:45:00.000Z,fox,1,,,1,2026-12-04T15:41:11.358Z,"BTC above 51,010 at 15:45 UTC, 4 Dec"
