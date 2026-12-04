@@ -1,9 +1,9 @@
 # What the record says
 
-Made 2026-12-04 00:02 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
+Made 2026-12-04 00:57 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
 
 ```
-Recorded 2026-11-30 12:40 UTC to 2026-12-04 00:01 UTC: 961 snapshots, 4,327 outcomes seen, 4,175 settled.
+Recorded 2026-11-30 12:40 UTC to 2026-12-04 00:56 UTC: 972 snapshots, 4,375 outcomes seen, 4,216 settled.
 Scored: 239 settled outcomes in 204 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
 15 minutes before the end, 210 outcomes in 182 events: the market's Brier score 0.120 (0 is perfect; always saying the average scores 0.248); the yardstick's 0.119 against the market's 0.120 on the same 210 outcomes: the yardstick was closer by 0.001 (90% range -0.006 to 0.008), so neither is clearly better.
 1 hour before the end, 85 outcomes in 60 events: the market's Brier score 0.056 (0 is perfect; always saying the average scores 0.250); the yardstick's 0.056 against the market's 0.056 on the same 85 outcomes: the yardstick was closer by 0.001 (90% range -0.001 to 0.003), so neither is clearly better.
@@ -19,7 +19,7 @@ Buying whichever side the yardstick called at least 5 points cheaper than its be
   6 hours before the end: 6 trades, 5 paid, $33.25 on $60.00 (+55.4%; 90% range -22.9% to +170.6%).
 4 moments were tried: the best of them looks better than it is. The yardstick is a driftless walk at the last week's volatility; it knows nothing of news, funding or the settling window. A gap is a question, not a trade.
 Cabbge's reading of the rules gave Hyperliquid's own result on all 21 outcomes where Hyperliquid said the settling price.
-126 settled ranges not scored: a range pays in proportion, not all or nothing.
+131 settled ranges not scored: a range pays in proportion, not all or nothing.
 
 The whole report, with every trade of the gap rule: data/report.json
 ```
