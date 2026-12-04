@@ -1,32 +1,32 @@
 {
   "from": 1796042418344,
-  "to": 1796358981712,
-  "snapshots": 1016,
-  "quoteRows": 155767,
-  "outcomes": 4570,
-  "settled": 4414,
-  "scored": 246,
-  "events": 211,
-  "unquoted": 706,
-  "unscored": 146,
+  "to": 1796362272756,
+  "snapshots": 1027,
+  "quoteRows": 157481,
+  "outcomes": 4620,
+  "settled": 4464,
+  "scored": 248,
+  "events": 213,
+  "unquoted": 711,
+  "unscored": 149,
   "horizons": [
     {
       "horizon": 900000,
-      "n": 217,
-      "events": 189,
-      "brierMarket": 0.11966423084182026,
-      "brierBase": 0.24808341650916343,
-      "logLossMarket": 0.3684858664466749,
+      "n": 219,
+      "events": 191,
+      "brierMarket": 0.12096449846906392,
+      "brierBase": 0.24770125727153317,
+      "logLossMarket": 0.3714780865859239,
       "paired": {
-        "n": 217,
-        "events": 189,
-        "brierMarket": 0.11966423084182026,
-        "brierFair": 0.11900615209585248,
-        "logLossFair": 0.35865524702874857,
-        "fairMinusMarket": -0.0006580787459677404,
+        "n": 219,
+        "events": 191,
+        "brierMarket": 0.12096449846906392,
+        "brierFair": 0.12012329012465746,
+        "logLossFair": 0.3613331277920406,
+        "fairMinusMarket": -0.0008412083444063907,
         "range": [
-          -0.007527650815566035,
-          0.006367132626690829
+          -0.00766348718812785,
+          0.006512358463876147
         ]
       },
       "bins": [
@@ -40,9 +40,9 @@
         {
           "from": 0.1,
           "to": 0.2,
-          "n": 15,
-          "said": 0.145989,
-          "happened": 0.26666666666666666
+          "n": 16,
+          "said": 0.145961875,
+          "happened": 0.25
         },
         {
           "from": 0.2,
@@ -82,9 +82,9 @@
         {
           "from": 0.7,
           "to": 0.8,
-          "n": 8,
-          "said": 0.7443831249999999,
-          "happened": 0.5
+          "n": 9,
+          "said": 0.7404688888888888,
+          "happened": 0.4444444444444444
         },
         {
           "from": 0.8,
