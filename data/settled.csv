@@ -4901,3 +4901,4 @@ id,expiry_utc,seen_utc,settle_fraction,settle_price,cabbge_reading,details
 58451,2026-12-04T13:00:00.000Z,2026-12-04T13:01:10.772Z,0,,,template
 58448,2026-12-04T13:00:00.000Z,2026-12-04T13:01:10.772Z,1,,,template
 58455,2026-12-04T13:00:00.000Z,2026-12-04T13:01:10.772Z,0,,,template
+58463,2026-12-04T13:05:00.000Z,2026-12-04T13:06:21.255Z,0,,,template
