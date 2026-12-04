@@ -5180,3 +5180,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 58576,above,ETH,1562,,,no,2026-12-04T15:30:00.000Z,fox,1,,,180,2026-12-04T15:16:13.679Z,"ETH above 1,562 at 15:30 UTC, 4 Dec"
 58584,above,BTC,51136.65,,,no,2026-12-04T15:30:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-04T15:16:13.679Z,"BTC above 51,136.65 at 15:30 UTC, 4 Dec (Chainlink)"
 58585,above,BTC,51340,,,no,2026-12-04T15:25:00.000Z,fox,1,,,1,2026-12-04T15:21:12.942Z,"BTC above 51,340 at 15:25 UTC, 4 Dec"
+58586,above,BTC,50900,,,no,2026-12-04T15:30:00.000Z,fox,1,,,1,2026-12-04T15:26:12.860Z,"BTC above 50,900 at 15:30 UTC, 4 Dec"
