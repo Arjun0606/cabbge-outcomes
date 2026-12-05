@@ -6505,3 +6505,4 @@ id,expiry_utc,seen_utc,settle_fraction,settle_price,cabbge_reading,details
 60095,2026-12-05T18:30:00.000Z,2026-12-05T18:31:10.860Z,1,,,template
 60096,2026-12-05T18:30:00.000Z,2026-12-05T18:31:10.860Z,0,,,template
 60099,2026-12-05T18:30:00.000Z,2026-12-05T18:31:10.860Z,0,,,template
+60103,2026-12-05T18:35:00.000Z,2026-12-05T18:36:12.158Z,0,,,template
