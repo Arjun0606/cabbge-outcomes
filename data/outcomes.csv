@@ -6886,3 +6886,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 60324,above,BTC,43770,,,no,2026-12-05T22:35:00.000Z,fox,1,,,1,2026-12-05T22:31:23.204Z,"BTC above 43,770 at 22:35 UTC, 5 Dec"
 60328,above,ETH,1342.72,,,no,2026-12-05T22:45:00.000Z,fox,1,https://data.chain.link/streams/eth-usd-twap-60s-streams,,60,2026-12-05T22:31:23.204Z,"ETH above 1,342.72 at 22:45 UTC, 5 Dec (Chainlink)"
 60329,above,BTC,43721.7,,,no,2026-12-05T22:45:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-05T22:31:23.204Z,"BTC above 43,721.7 at 22:45 UTC, 5 Dec (Chainlink)"
+60330,above,BTC,43560,,,no,2026-12-05T22:40:00.000Z,fox,1,,,1,2026-12-05T22:36:13.468Z,"BTC above 43,560 at 22:40 UTC, 5 Dec"
