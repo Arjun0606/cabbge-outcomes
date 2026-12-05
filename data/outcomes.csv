@@ -6615,3 +6615,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 60042,touch,HYPE,55,,,,2027-01-01T00:00:00.000Z,out,2,,,3,2026-12-05T17:36:11.810Z,"HYPE touches 55 before 00:00 UTC, 1 Jan"
 60041,above,BTC,44210,,,no,2026-12-05T17:40:00.000Z,fox,1,,,1,2026-12-05T17:36:11.810Z,"BTC above 44,210 at 17:40 UTC, 5 Dec"
 60043,touch,HYPE,50,,,,2027-01-01T00:00:00.000Z,out,2,,,3,2026-12-05T17:36:11.810Z,"HYPE touches 50 before 00:00 UTC, 1 Jan"
+60046,above,BTC,44490,,,no,2026-12-05T17:45:00.000Z,fox,1,,,1,2026-12-05T17:41:13.686Z,"BTC above 44,490 at 17:45 UTC, 5 Dec"
