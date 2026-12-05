@@ -6001,3 +6001,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 59410,range,BTC,,44000,45000,,2026-12-05T07:00:00.000Z,skew,2,,,90,2026-12-05T06:06:09.444Z,"BTC between 44,000 and 45,000 at 07:00 UTC, 5 Dec"
 59411,range,BTC,,45000,46000,,2026-12-05T07:00:00.000Z,skew,2,,,90,2026-12-05T06:06:09.444Z,"BTC between 45,000 and 46,000 at 07:00 UTC, 5 Dec"
 59412,range,BTC,,43000,44000,,2026-12-05T07:00:00.000Z,skew,2,,,90,2026-12-05T06:06:09.444Z,"BTC between 43,000 and 44,000 at 07:00 UTC, 5 Dec"
+59414,above,BTC,44650,,,no,2026-12-05T06:15:00.000Z,fox,1,,,1,2026-12-05T06:11:10.767Z,"BTC above 44,650 at 06:15 UTC, 5 Dec"
