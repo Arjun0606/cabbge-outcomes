@@ -6612,3 +6612,6 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 60036,above,BTC,44402,,,no,2026-12-05T17:45:00.000Z,out,2,,,60,2026-12-05T17:31:11.055Z,"BTC above 44,402 at 17:45 UTC, 5 Dec"
 60033,above,xyz:ANT,128.2,,,no,2026-12-05T17:45:00.000Z,fox,1,,,180,2026-12-05T17:31:11.055Z,"ANT above 128.2 at 17:45 UTC, 5 Dec"
 60039,above,BTC,44338.05,,,no,2026-12-05T17:45:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-05T17:31:11.055Z,"BTC above 44,338.05 at 17:45 UTC, 5 Dec (Chainlink)"
+60042,touch,HYPE,55,,,,2027-01-01T00:00:00.000Z,out,2,,,3,2026-12-05T17:36:11.810Z,"HYPE touches 55 before 00:00 UTC, 1 Jan"
+60041,above,BTC,44210,,,no,2026-12-05T17:40:00.000Z,fox,1,,,1,2026-12-05T17:36:11.810Z,"BTC above 44,210 at 17:40 UTC, 5 Dec"
+60043,touch,HYPE,50,,,,2027-01-01T00:00:00.000Z,out,2,,,3,2026-12-05T17:36:11.810Z,"HYPE touches 50 before 00:00 UTC, 1 Jan"
