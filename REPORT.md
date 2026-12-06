@@ -1,11 +1,11 @@
 # What the record says
 
-Made 2026-12-06 15:17 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
+Made 2026-12-06 16:12 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
 
 ```
-Recorded 2026-11-30 12:40 UTC to 2026-12-06 15:16 UTC: 1,720 snapshots, 7,787 outcomes seen, 7,627 settled.
-Scored: 426 settled outcomes in 352 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
-15 minutes before the end, 379 outcomes in 321 events: the market's Brier score 0.108 (0 is perfect; always saying the average scores 0.248); the yardstick's 0.110 against the market's 0.108 on the same 378 outcomes: the market was closer by 0.002 (90% range -0.003 to 0.007), so neither is clearly better.
+Recorded 2026-11-30 12:40 UTC to 2026-12-06 16:11 UTC: 1,731 snapshots, 7,835 outcomes seen, 7,675 settled.
+Scored: 428 settled outcomes in 354 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
+15 minutes before the end, 381 outcomes in 323 events: the market's Brier score 0.108 (0 is perfect; always saying the average scores 0.248); the yardstick's 0.110 against the market's 0.108 on the same 380 outcomes: the market was closer by 0.002 (90% range -0.003 to 0.008), so neither is clearly better.
 1 hour before the end, 146 outcomes in 96 events: the market's Brier score 0.046 (0 is perfect; always saying the average scores 0.249); the yardstick's 0.046 against the market's 0.046 on the same 146 outcomes: the yardstick was closer by 0.000 (90% range -0.003 to 0.003), so neither is clearly better.
 6 hours before the end, 131 outcomes in 89 events: the market's Brier score 0.109 (0 is perfect; always saying the average scores 0.250); the yardstick's 0.109 against the market's 0.109 on the same 131 outcomes: the market was closer by 0.000 (90% range -0.007 to 0.008), so neither is clearly better.
 24 hours before the end, 36 outcomes in 11 events: the market's Brier score 0.115 (0 is perfect; always saying the average scores 0.231); the yardstick's 0.113 against the market's 0.115 on the same 36 outcomes: the yardstick was closer by 0.002, over too few events to judge.
@@ -16,12 +16,12 @@ Scored: 426 settled outcomes in 352 events (outcomes on the same price at the sa
   50% to 60%, it happened 67% of the time (6 outcomes, 51% said on average)
   90% to 100%, it happened 100% of the time (56 outcomes, 97% said on average)
 Buying whichever side the yardstick called at least 5 points cheaper than its best offer, $10 a time, held to the end, after Cabbge's fee and Hyperliquid's settlement fee:
-  15 minutes before the end: 75 trades, 40 paid, $48.41 on $750.00 (+6.5%; 90% range -20.8% to +33.2%). 40 more signals had too little at the best offer.
+  15 minutes before the end: 76 trades, 40 paid, $38.41 on $760.00 (+5.1%; 90% range -21.7% to +33.6%). 40 more signals had too little at the best offer.
   1 hour before the end: 8 trades, 3 paid, -$43.42 on $80.00 (-54.3%; 90% range -86.9% to -18.3%). 2 more signals had too little at the best offer.
   6 hours before the end: 24 trades, 15 paid, $10.86 on $240.00 (+4.5%; 90% range -32.0% to +48.0%). 1 more signal had too little at the best offer.
 4 moments were tried: the best of them looks better than it is. The yardstick is a driftless walk at the last week's volatility; it knows nothing of news, funding or the settling window. A gap is a question, not a trade.
 Cabbge's reading of the rules gave Hyperliquid's own result on all 42 outcomes where Hyperliquid said the settling price.
-393 settled ranges not scored: a range pays in proportion, not all or nothing.
+399 settled ranges not scored: a range pays in proportion, not all or nothing.
 
 The whole report, with every trade of the gap rule: data/report.json
 ```
