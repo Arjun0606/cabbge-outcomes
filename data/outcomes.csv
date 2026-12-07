@@ -9243,3 +9243,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 62777,range,BTC,,47000,48000,,2026-12-07T19:00:00.000Z,skew,2,,,90,2026-12-07T18:06:12.924Z,"BTC between 47,000 and 48,000 at 19:00 UTC, 7 Dec"
 62778,range,BTC,,48000,49000,,2026-12-07T19:00:00.000Z,skew,2,,,90,2026-12-07T18:06:12.924Z,"BTC between 48,000 and 49,000 at 19:00 UTC, 7 Dec"
 62779,range,BTC,,46000,47000,,2026-12-07T19:00:00.000Z,skew,2,,,90,2026-12-07T18:06:12.924Z,"BTC between 46,000 and 47,000 at 19:00 UTC, 7 Dec"
+62781,above,BTC,47680,,,no,2026-12-07T18:15:00.000Z,fox,1,,,1,2026-12-07T18:11:12.442Z,"BTC above 47,680 at 18:15 UTC, 7 Dec"
