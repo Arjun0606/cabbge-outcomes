@@ -8819,3 +8819,4 @@ id,expiry_utc,seen_utc,settle_fraction,settle_price,cabbge_reading,details
 62499,2026-12-07T13:00:00.000Z,2026-12-07T13:01:13.433Z,0,,,template
 62494,2026-12-07T13:00:00.000Z,2026-12-07T13:01:13.433Z,0,,,template
 62502,2026-12-07T13:00:00.000Z,2026-12-07T13:01:13.433Z,0,,,template
+62509,2026-12-07T13:05:00.000Z,2026-12-07T13:06:18.341Z,1,,,template
