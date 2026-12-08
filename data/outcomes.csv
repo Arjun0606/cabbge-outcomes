@@ -10268,3 +10268,6 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 63988,above,xyz:ANT,113.75,,,no,2026-12-08T17:00:00.000Z,fox,1,,,60,2026-12-08T16:01:15.064Z,"ANT above 113.75 at 17:00 UTC, 8 Dec"
 63987,above,xyz:ANT,113.7,,,no,2026-12-08T16:15:00.000Z,fox,1,,,60,2026-12-08T16:01:15.064Z,"ANT above 113.7 at 16:15 UTC, 8 Dec"
 63985,above,BTC,46392,,,no,2026-12-08T16:15:00.000Z,out,2,,,60,2026-12-08T16:01:15.064Z,"BTC above 46,392 at 16:15 UTC, 8 Dec"
+63990,above,BTC,46310,,,no,2026-12-08T16:10:00.000Z,fox,1,,,1,2026-12-08T16:06:16.252Z,"BTC above 46,310 at 16:10 UTC, 8 Dec"
+63991,above,BTC,45952,,,no,2026-12-08T20:00:00.000Z,skew,2,,,90,2026-12-08T16:06:16.252Z,"BTC above 45,952 at 20:00 UTC, 8 Dec"
+63992,above,BTC,46202,,,no,2026-12-08T20:00:00.000Z,skew,2,,,90,2026-12-08T16:06:16.252Z,"BTC above 46,202 at 20:00 UTC, 8 Dec"
