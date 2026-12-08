@@ -9568,3 +9568,4 @@ id,expiry_utc,seen_utc,settle_fraction,settle_price,cabbge_reading,details
 63422,2026-12-08T06:00:00.000Z,2026-12-08T06:01:11.700Z,1,,,template
 63424,2026-12-08T06:00:00.000Z,2026-12-08T06:01:11.700Z,0,,,template
 63430,2026-12-08T06:05:00.000Z,2026-12-08T06:06:24.703Z,1,,,template
+63449,2026-12-08T06:10:00.000Z,2026-12-08T06:11:15.075Z,0,,,template
