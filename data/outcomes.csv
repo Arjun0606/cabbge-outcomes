@@ -9408,3 +9408,6 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 63115,above,ETH,1443.2,,,no,2026-12-08T00:15:00.000Z,out,2,,,60,2026-12-08T00:01:17.031Z,"ETH above 1,443.2 at 00:15 UTC, 8 Dec"
 63112,above,BTC,47500,,,no,2026-12-08T00:05:00.000Z,fox,1,,,1,2026-12-08T00:01:17.031Z,"BTC above 47,500 at 00:05 UTC, 8 Dec"
 63117,above,ETH,1442.76,,,no,2026-12-08T00:15:00.000Z,fox,1,https://data.chain.link/streams/eth-usd-twap-60s-streams,,60,2026-12-08T00:01:17.031Z,"ETH above 1,442.76 at 00:15 UTC, 8 Dec (Chainlink)"
+63119,above,BTC,47470,,,no,2026-12-08T00:10:00.000Z,fox,1,,,1,2026-12-08T00:06:17.828Z,"BTC above 47,470 at 00:10 UTC, 8 Dec"
+63120,above,BTC,47227,,,no,2026-12-08T04:00:00.000Z,skew,2,,,90,2026-12-08T00:06:17.828Z,"BTC above 47,227 at 04:00 UTC, 8 Dec"
+63121,above,BTC,47477,,,no,2026-12-08T04:00:00.000Z,skew,2,,,90,2026-12-08T00:06:17.828Z,"BTC above 47,477 at 04:00 UTC, 8 Dec"
