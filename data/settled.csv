@@ -9763,3 +9763,4 @@ id,expiry_utc,seen_utc,settle_fraction,settle_price,cabbge_reading,details
 63641,2026-12-08T09:30:00.000Z,2026-12-08T09:31:13.024Z,1,,,template
 63643,2026-12-08T09:30:00.000Z,2026-12-08T09:31:13.024Z,1,,,template
 63646,2026-12-08T09:35:00.000Z,2026-12-08T09:36:12.514Z,0,,,template
+63653,2026-12-08T09:40:00.000Z,2026-12-08T09:41:11.416Z,0,,,template
