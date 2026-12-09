@@ -1,9 +1,9 @@
 # What the record says
 
-Made 2026-12-09 17:57 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
+Made 2026-12-09 18:52 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
 
 ```
-Recorded 2026-11-30 12:40 UTC to 2026-12-09 17:56 UTC: 2,574 snapshots, 11,602 outcomes seen, 11,444 settled.
+Recorded 2026-11-30 12:40 UTC to 2026-12-09 18:51 UTC: 2,585 snapshots, 11,651 outcomes seen, 11,490 settled.
 Scored: 675 settled outcomes in 510 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
 15 minutes before the end, 569 outcomes in 455 events: the market's Brier score 0.102 (0 is perfect; always saying the average scores 0.249); the yardstick's 0.103 against the market's 0.102 on the same 568 outcomes: the market was closer by 0.000 (90% range -0.005 to 0.006), so neither is clearly better.
 1 hour before the end, 252 outcomes in 140 events: the market's Brier score 0.057 (0 is perfect; always saying the average scores 0.249); the yardstick's 0.060 against the market's 0.057 on the same 252 outcomes: the market was closer by 0.003 (90% range 0.000 to 0.007).
@@ -24,7 +24,7 @@ Buying whichever side the yardstick called at least 5 points cheaper than its be
   6 hours before the end: 42 trades, 24 paid, -$42.85 on $420.00 (-10.2%; 90% range -36.8% to +18.7%). 3 more signals had too little at the best offer.
 4 moments were tried: the best of them looks better than it is. The yardstick is a driftless walk at the last week's volatility; it knows nothing of news, funding or the settling window. A gap is a question, not a trade.
 Cabbge's reading of the rules gave Hyperliquid's own result on all 63 outcomes where Hyperliquid said the settling price.
-694 settled ranges not scored: a range pays in proportion, not all or nothing.
+697 settled ranges not scored: a range pays in proportion, not all or nothing.
 
 The whole report, with every trade of the gap rule: data/report.json
 ```
