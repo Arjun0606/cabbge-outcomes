@@ -1,32 +1,32 @@
 {
   "from": 1796042418344,
-  "to": 1796805972974,
-  "snapshots": 2464,
-  "quoteRows": 389443,
-  "outcomes": 11188,
-  "settled": 11025,
-  "scored": 655,
-  "events": 496,
-  "unquoted": 1659,
-  "unscored": 661,
+  "to": 1796809274265,
+  "snapshots": 2475,
+  "quoteRows": 391206,
+  "outcomes": 11230,
+  "settled": 11067,
+  "scored": 656,
+  "events": 497,
+  "unquoted": 1663,
+  "unscored": 664,
   "horizons": [
     {
       "horizon": 900000,
-      "n": 551,
-      "events": 441,
-      "brierMarket": 0.09826105223883848,
-      "brierBase": 0.24818100072134022,
-      "logLossMarket": 0.31342711656730565,
+      "n": 552,
+      "events": 442,
+      "brierMarket": 0.09875258106490035,
+      "brierBase": 0.248263888888887,
+      "logLossMarket": 0.31455555953839953,
       "paired": {
-        "n": 550,
-        "events": 440,
-        "brierMarket": 0.0984320256974091,
-        "brierFair": 0.10220811626909093,
-        "logLossFair": 0.32384003060435423,
-        "fairMinusMarket": 0.0037760905716818258,
+        "n": 551,
+        "events": 441,
+        "brierMarket": 0.09892413629364791,
+        "brierFair": 0.10260365920217787,
+        "logLossFair": 0.32476644812471206,
+        "fairMinusMarket": 0.0036795229085299533,
         "range": [
-          -0.0009249003471119083,
-          0.007918207904537043
+          -0.0007523865801363588,
+          0.008004026506171182
         ]
       },
       "bins": [
@@ -54,9 +54,9 @@
         {
           "from": 0.3,
           "to": 0.4,
-          "n": 31,
-          "said": 0.34396919354838706,
-          "happened": 0.25806451612903225
+          "n": 32,
+          "said": 0.34547218749999997,
+          "happened": 0.28125
         },
         {
           "from": 0.4,
