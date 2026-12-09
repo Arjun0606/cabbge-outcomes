@@ -11628,3 +11628,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 65391,above,xyz:CL,81.5,,,no,2026-12-09T18:30:00.000Z,fox,1,,,60,2026-12-09T18:16:21.380Z,"CL above 81.5 at 18:30 UTC, 9 Dec"
 65392,above,BTC,50842.96,,,no,2026-12-09T18:20:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-09T18:16:21.380Z,"BTC above 50,842.96 at 18:20 UTC, 9 Dec (Chainlink)"
 65393,above,BTC,50807.61,,,no,2026-12-09T18:25:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-09T18:21:19.765Z,"BTC above 50,807.61 at 18:25 UTC, 9 Dec (Chainlink)"
+65394,above,BTC,50746.19,,,no,2026-12-09T18:30:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-09T18:26:14.490Z,"BTC above 50,746.19 at 18:30 UTC, 9 Dec (Chainlink)"
