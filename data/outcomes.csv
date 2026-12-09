@@ -11484,3 +11484,8 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 65241,above,BTC,50526.99,,,no,2026-12-09T15:05:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-09T15:01:16.213Z,"BTC above 50,526.99 at 15:05 UTC, 9 Dec (Chainlink)"
 65245,above,xyz:ANT,118.25,,,no,2026-12-09T15:15:00.000Z,fox,1,,,60,2026-12-09T15:01:16.213Z,"ANT above 118.25 at 15:15 UTC, 9 Dec"
 65246,above,xyz:CL,82.5,,,no,2026-12-09T15:15:00.000Z,fox,1,,,60,2026-12-09T15:01:16.213Z,"CL above 82.5 at 15:15 UTC, 9 Dec"
+65253,above,BTC,50510.79,,,no,2026-12-09T15:10:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-09T15:06:18.031Z,"BTC above 50,510.79 at 15:10 UTC, 9 Dec (Chainlink)"
+65249,above,BTC,50439,,,no,2026-12-09T16:00:00.000Z,skew,2,,,90,2026-12-09T15:06:18.031Z,"BTC above 50,439 at 16:00 UTC, 9 Dec"
+65250,range,BTC,,50000,51000,,2026-12-09T16:00:00.000Z,skew,2,,,90,2026-12-09T15:06:18.031Z,"BTC between 50,000 and 51,000 at 16:00 UTC, 9 Dec"
+65251,range,BTC,,51000,52000,,2026-12-09T16:00:00.000Z,skew,2,,,90,2026-12-09T15:06:18.031Z,"BTC between 51,000 and 52,000 at 16:00 UTC, 9 Dec"
+65252,range,BTC,,49000,50000,,2026-12-09T16:00:00.000Z,skew,2,,,90,2026-12-09T15:06:18.031Z,"BTC between 49,000 and 50,000 at 16:00 UTC, 9 Dec"
