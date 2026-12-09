@@ -10766,3 +10766,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 64484,range,BTC,,47000,48000,,2026-12-09T02:00:00.000Z,skew,2,,,90,2026-12-09T01:06:19.275Z,"BTC between 47,000 and 48,000 at 02:00 UTC, 9 Dec"
 64485,range,BTC,,48000,49000,,2026-12-09T02:00:00.000Z,skew,2,,,90,2026-12-09T01:06:19.275Z,"BTC between 48,000 and 49,000 at 02:00 UTC, 9 Dec"
 64486,range,BTC,,46000,47000,,2026-12-09T02:00:00.000Z,skew,2,,,90,2026-12-09T01:06:19.275Z,"BTC between 46,000 and 47,000 at 02:00 UTC, 9 Dec"
+64488,above,BTC,47360,,,no,2026-12-09T01:15:00.000Z,fox,1,,,1,2026-12-09T01:11:15.309Z,"BTC above 47,360 at 01:15 UTC, 9 Dec"
