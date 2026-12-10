@@ -13060,3 +13060,6 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 66868,above,BTC,47297.67,,,no,2026-12-10T21:10:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-10T21:06:18.858Z,"BTC above 47,297.67 at 21:10 UTC, 10 Dec (Chainlink)"
 66869,above,BTC,47309,,,no,2026-12-10T22:00:00.000Z,skew,2,,,90,2026-12-10T21:06:18.858Z,"BTC above 47,309 at 22:00 UTC, 10 Dec"
 66870,range,BTC,,47000,48000,,2026-12-10T22:00:00.000Z,skew,2,,,90,2026-12-10T21:06:18.858Z,"BTC between 47,000 and 48,000 at 22:00 UTC, 10 Dec"
+66873,above,BTC,47373.68,,,no,2026-12-10T21:15:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-10T21:11:14.912Z,"BTC above 47,373.68 at 21:15 UTC, 10 Dec (Chainlink)"
+66871,range,BTC,,48000,49000,,2026-12-10T22:00:00.000Z,skew,2,,,90,2026-12-10T21:11:14.912Z,"BTC between 48,000 and 49,000 at 22:00 UTC, 10 Dec"
+66872,range,BTC,,46000,47000,,2026-12-10T22:00:00.000Z,skew,2,,,90,2026-12-10T21:11:14.912Z,"BTC between 46,000 and 47,000 at 22:00 UTC, 10 Dec"
