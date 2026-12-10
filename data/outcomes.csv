@@ -12167,3 +12167,8 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 65933,above,xyz:ANT,118.45,,,no,2026-12-10T04:30:00.000Z,fox,1,,,60,2026-12-10T04:16:14.549Z,"ANT above 118.45 at 04:30 UTC, 10 Dec"
 65934,above,BTC,48917.31,,,no,2026-12-10T04:25:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-10T04:21:15.495Z,"BTC above 48,917.31 at 04:25 UTC, 10 Dec (Chainlink)"
 65935,above,BTC,48885.03,,,no,2026-12-10T04:30:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-10T04:26:14.331Z,"BTC above 48,885.03 at 04:30 UTC, 10 Dec (Chainlink)"
+65936,above,BTC,48850,,,no,2026-12-10T04:45:00.000Z,fox,1,,,1,2026-12-10T04:31:12.996Z,"BTC above 48,850 at 04:45 UTC, 10 Dec"
+65938,above,HYPE,63.236,,,no,2026-12-10T04:45:00.000Z,out,2,,,60,2026-12-10T04:31:12.996Z,"HYPE above 63.236 at 04:45 UTC, 10 Dec"
+65939,above,BTC,48841,,,no,2026-12-10T04:45:00.000Z,out,2,,,60,2026-12-10T04:31:12.996Z,"BTC above 48,841 at 04:45 UTC, 10 Dec"
+65937,above,ETH,1480.9,,,no,2026-12-10T04:45:00.000Z,out,2,,,60,2026-12-10T04:31:12.996Z,"ETH above 1,480.9 at 04:45 UTC, 10 Dec"
+65940,above,xyz:ANT,120.05,,,no,2026-12-10T04:45:00.000Z,fox,1,,,60,2026-12-10T04:31:12.996Z,"ANT above 120.05 at 04:45 UTC, 10 Dec"
