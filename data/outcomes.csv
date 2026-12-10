@@ -12287,3 +12287,16 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 66056,above,ETH,1484.18,,,no,2026-12-10T07:00:00.000Z,fox,1,https://data.chain.link/streams/eth-usd-twap-60s-streams,,60,2026-12-10T06:51:15.140Z,"ETH above 1,484.18 at 07:00 UTC, 10 Dec (Chainlink)"
 66058,above,BTC,48734.5,,,no,2026-12-10T07:00:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-10T06:56:13.559Z,"BTC above 48,734.5 at 07:00 UTC, 10 Dec (Chainlink)"
 66059,above,BTC,48800,,,no,2026-12-10T08:00:00.000Z,fox,1,,,1,2026-12-10T06:56:13.559Z,"BTC above 48,800 at 08:00 UTC, 10 Dec"
+66072,above,xyz:ANT,119.25,,,no,2026-12-10T08:00:00.000Z,fox,1,,,60,2026-12-10T07:01:13.934Z,"ANT above 119.25 at 08:00 UTC, 10 Dec"
+66063,rate,,,,,,2027-01-27T19:00:00.000Z,out,2,,816,,2026-12-10T07:01:13.934Z,Federal Open Market Committee January 2027 rate decision: a rise
+66064,above,BTC,48750,,,no,2026-12-10T07:15:00.000Z,fox,1,,,1,2026-12-10T07:01:13.934Z,"BTC above 48,750 at 07:15 UTC, 10 Dec"
+66067,above,BTC,48794.03,,,no,2026-12-10T07:15:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-10T07:01:13.934Z,"BTC above 48,794.03 at 07:15 UTC, 10 Dec (Chainlink)"
+66070,above,ETH,1486.16,,,no,2026-12-10T07:15:00.000Z,fox,1,https://data.chain.link/streams/eth-usd-twap-60s-streams,,60,2026-12-10T07:01:13.934Z,"ETH above 1,486.16 at 07:15 UTC, 10 Dec (Chainlink)"
+66073,above,xyz:CL,82,,,no,2026-12-10T08:00:00.000Z,fox,1,,,60,2026-12-10T07:01:13.934Z,"CL above 82 at 08:00 UTC, 10 Dec"
+66066,above,ETH,1486.1,,,no,2026-12-10T07:15:00.000Z,out,2,,,60,2026-12-10T07:01:13.934Z,"ETH above 1,486.1 at 07:15 UTC, 10 Dec"
+66069,above,BTC,48805,,,no,2026-12-10T07:15:00.000Z,out,2,,,60,2026-12-10T07:01:13.934Z,"BTC above 48,805 at 07:15 UTC, 10 Dec"
+66068,above,HYPE,62.922,,,no,2026-12-10T07:15:00.000Z,out,2,,,60,2026-12-10T07:01:13.934Z,"HYPE above 62.922 at 07:15 UTC, 10 Dec"
+66065,above,BTC,48794.03,,,no,2026-12-10T07:05:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-10T07:01:13.934Z,"BTC above 48,794.03 at 07:05 UTC, 10 Dec (Chainlink)"
+66061,rate,,,,,,2027-01-27T19:00:00.000Z,out,2,,816,,2026-12-10T07:01:13.934Z,Federal Open Market Committee January 2027 rate decision: no change
+66062,rate,,,,,,2027-01-27T19:00:00.000Z,out,2,,816,,2026-12-10T07:01:13.934Z,Federal Open Market Committee January 2027 rate decision: a cut
+66071,above,xyz:ANT,119.35,,,no,2026-12-10T07:15:00.000Z,fox,1,,,60,2026-12-10T07:01:13.934Z,"ANT above 119.35 at 07:15 UTC, 10 Dec"
