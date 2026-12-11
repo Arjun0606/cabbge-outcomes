@@ -1,41 +1,41 @@
 {
   "from": 1796042418344,
-  "to": 1796978777132,
-  "snapshots": 3015,
-  "quoteRows": 476629,
-  "outcomes": 13628,
-  "settled": 13475,
-  "scored": 842,
-  "events": 627,
-  "unquoted": 1938,
-  "unscored": 859,
+  "to": 1796982077232,
+  "snapshots": 3026,
+  "quoteRows": 478363,
+  "outcomes": 13677,
+  "settled": 13517,
+  "scored": 845,
+  "events": 630,
+  "unquoted": 1940,
+  "unscored": 862,
   "horizons": [
     {
       "horizon": 900000,
-      "n": 706,
-      "events": 562,
-      "brierMarket": 0.09990744344989384,
-      "brierBase": 0.24754231235304205,
-      "logLossMarket": 0.31965106071123356,
+      "n": 709,
+      "events": 565,
+      "brierMarket": 0.09949441901971094,
+      "brierBase": 0.24749294284048845,
+      "logLossMarket": 0.3184689241715243,
       "paired": {
-        "n": 702,
-        "events": 560,
-        "brierMarket": 0.10047018800534195,
-        "brierFair": 0.10047551529017093,
-        "logLossFair": 0.32757657481286834,
-        "fairMinusMarket": 0.000005327284829065207,
+        "n": 705,
+        "events": 563,
+        "brierMarket": 0.10005242551645398,
+        "brierFair": 0.10016620383815601,
+        "logLossFair": 0.3267455977055871,
+        "fairMinusMarket": 0.00011377832170213304,
         "range": [
-          -0.004658046543370942,
-          0.004685830963345585
+          -0.004488585478785593,
+          0.004677242815602325
         ]
       },
       "bins": [
         {
           "from": 0,
           "to": 0.1,
-          "n": 200,
-          "said": 0.029159375,
-          "happened": 0.03
+          "n": 202,
+          "said": 0.02937,
+          "happened": 0.0297029702970297
         },
         {
           "from": 0.1,
@@ -96,9 +96,9 @@
         {
           "from": 0.9,
           "to": 1,
-          "n": 189,
-          "said": 0.9709004232804233,
-          "happened": 0.9629629629629629
+          "n": 190,
+          "said": 0.970967605263158,
+          "happened": 0.9631578947368421
         }
       ]
     },
@@ -384,8 +384,8 @@
   "gap": [
     {
       "horizon": 900000,
-      "signals": 248,
-      "thin": 86,
+      "signals": 249,
+      "thin": 87,
       "trades": 162,
       "won": 82,
       "staked": 1620,
