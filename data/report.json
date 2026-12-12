@@ -1,14 +1,14 @@
 {
   "from": 1796042418344,
-  "to": 1797048075569,
-  "snapshots": 3246,
-  "quoteRows": 513478,
-  "outcomes": 14679,
-  "settled": 14521,
+  "to": 1797051382786,
+  "snapshots": 3257,
+  "quoteRows": 515241,
+  "outcomes": 14724,
+  "settled": 14561,
   "scored": 943,
   "events": 691,
-  "unquoted": 2019,
-  "unscored": 930,
+  "unquoted": 2020,
+  "unscored": 934,
   "horizons": [
     {
       "horizon": 900000,
