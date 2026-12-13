@@ -16377,3 +16377,7 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 70386,above,xyz:ANT,119.85,,,no,2026-12-13T12:15:00.000Z,fox,1,,,60,2026-12-13T12:01:18.738Z,"ANT above 119.85 at 12:15 UTC, 13 Dec"
 70387,above,BTC,47700,,,no,2026-12-13T13:00:00.000Z,fox,1,,,60,2026-12-13T12:01:18.738Z,"BTC above 47,700 at 13:00 UTC, 13 Dec"
 70388,above,xyz:ANT,119.75,,,no,2026-12-13T13:00:00.000Z,fox,1,,,60,2026-12-13T12:01:18.738Z,"ANT above 119.75 at 13:00 UTC, 13 Dec"
+70394,above,BTC,47573.81,,,no,2026-12-13T12:10:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-13T12:06:17.957Z,"BTC above 47,573.81 at 12:10 UTC, 13 Dec (Chainlink)"
+70395,above,BTC,47500,,,no,2026-12-13T16:00:00.000Z,skew,2,,,90,2026-12-13T12:06:17.957Z,"BTC above 47,500 at 16:00 UTC, 13 Dec"
+70396,above,BTC,47750,,,no,2026-12-13T16:00:00.000Z,skew,2,,,90,2026-12-13T12:06:17.957Z,"BTC above 47,750 at 16:00 UTC, 13 Dec"
+70397,above,BTC,47250,,,no,2026-12-13T16:00:00.000Z,skew,2,,,90,2026-12-13T12:06:17.957Z,"BTC above 47,250 at 16:00 UTC, 13 Dec"
