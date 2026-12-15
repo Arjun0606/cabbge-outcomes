@@ -18681,3 +18681,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 72764,above,xyz:SKHX,858.16,,,no,2026-12-16T06:30:00.000Z,out,2,,,60,2026-12-15T06:31:16.158Z,"SKHX above 858.16 at 06:30 UTC, 16 Dec"
 72765,above,BTC,44050,,,no,2026-12-15T06:45:00.000Z,fox,1,,,60,2026-12-15T06:31:16.158Z,"BTC above 44,050 at 06:45 UTC, 15 Dec"
 72769,above,BTC,44016.64,,,no,2026-12-15T06:35:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-15T06:31:16.158Z,"BTC above 44,016.64 at 06:35 UTC, 15 Dec (Chainlink)"
+72770,above,BTC,44052.36,,,no,2026-12-15T06:40:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-15T06:36:16.098Z,"BTC above 44,052.36 at 06:40 UTC, 15 Dec (Chainlink)"
