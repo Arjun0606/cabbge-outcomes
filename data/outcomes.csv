@@ -22141,3 +22141,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 76292,above,xyz:DRAM,44,,,no,2026-12-21T21:00:00.000Z,skew,2,,,90,2026-12-17T21:31:19.511Z,"DRAM above 44 at 21:00 UTC, 21 Dec"
 76293,above,xyz:DRAM,42,,,no,2026-12-21T21:00:00.000Z,skew,2,,,90,2026-12-17T21:31:19.511Z,"DRAM above 42 at 21:00 UTC, 21 Dec"
 76294,above,BTC,45953.88,,,no,2026-12-17T21:40:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-17T21:36:23.962Z,"BTC above 45,953.88 at 21:40 UTC, 17 Dec (Chainlink)"
+76295,above,BTC,45849.94,,,no,2026-12-17T21:45:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-17T21:41:39.354Z,"BTC above 45,849.94 at 21:45 UTC, 17 Dec (Chainlink)"
