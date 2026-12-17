@@ -1,9 +1,9 @@
 # What the record says
 
-Made 2026-12-17 09:37 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
+Made 2026-12-17 10:32 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
 
 ```
-Recorded 2026-11-30 12:40 UTC to 2026-12-17 09:36 UTC: 4,752 snapshots, 21,467 outcomes seen, 21,301 settled.
+Recorded 2026-11-30 12:40 UTC to 2026-12-17 10:31 UTC: 4,763 snapshots, 21,519 outcomes seen, 21,353 settled.
 Scored: 1,578 settled outcomes in 1,101 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
 15 minutes before the end, 1,302 outcomes in 1,002 events: the market's Brier score 0.091 (0 is perfect; always saying the average scores 0.250); the yardstick's 0.093 against the market's 0.091 on the same 1,298 outcomes: the market was closer by 0.002 (90% range -0.001 to 0.005), so neither is clearly better.
 1 hour before the end, 579 outcomes in 289 events: the market's Brier score 0.056 (0 is perfect; always saying the average scores 0.249); the yardstick's 0.062 against the market's 0.056 on the same 576 outcomes: the market was closer by 0.005 (90% range 0.002 to 0.009).
@@ -27,7 +27,7 @@ Buying whichever side the yardstick called at least 5 points cheaper than its be
   24 hours before the end: 2 trades, 2 paid, $24.51 on $20.00 (+122.6%; 90% range +31.2% to +213.9%). 4 more signals had too little at the best offer.
 4 moments were tried: the best of them looks better than it is. The yardstick is a driftless walk at the last week's volatility; it knows nothing of news, funding or the settling window. A gap is a question, not a trade.
 Cabbge's reading of the rules gave Hyperliquid's own result on all 119 outcomes where Hyperliquid said the settling price.
-1,444 settled ranges not scored: a range pays in proportion, not all or nothing.
+1,447 settled ranges not scored: a range pays in proportion, not all or nothing.
 
 The whole report, with every trade of the gap rule: data/report.json
 ```
