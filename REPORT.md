@@ -1,9 +1,9 @@
 # What the record says
 
-Made 2026-12-19 12:02 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
+Made 2026-12-19 12:57 UTC by `node cabbge-bot.mjs --outcomes-report data`. A record is the past, not the future.
 
 ```
-Recorded 2026-11-30 12:40 UTC to 2026-12-19 12:01 UTC: 5,355 snapshots, 24,404 outcomes seen, 24,172 settled.
+Recorded 2026-11-30 12:40 UTC to 2026-12-19 12:56 UTC: 5,366 snapshots, 24,438 outcomes seen, 24,207 settled.
 Scored: 1,939 settled outcomes in 1,269 events (outcomes on the same price at the same time, or in one question, count as one event: they rise and fall together).
 15 minutes before the end, 1,589 outcomes in 1,153 events: the market's Brier score 0.086 (0 is perfect; always saying the average scores 0.250); the yardstick's 0.090 against the market's 0.086 on the same 1,585 outcomes: the market was closer by 0.003 (90% range 0.001 to 0.006).
 1 hour before the end, 674 outcomes in 327 events: the market's Brier score 0.057 (0 is perfect; always saying the average scores 0.250); the yardstick's 0.062 against the market's 0.057 on the same 671 outcomes: the market was closer by 0.005 (90% range 0.002 to 0.008).
