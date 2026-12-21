@@ -27651,3 +27651,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 82066,above,ETH,1476.98,,,no,2026-12-21T22:30:00.000Z,fox,1,https://data.chain.link/streams/eth-usd-twap-60s-streams,,60,2026-12-21T22:16:25.823Z,"ETH above 1,476.98 at 22:30 UTC, 21 Dec (Chainlink)"
 82069,above,ETH,1478.1,,,no,2026-12-21T22:30:00.000Z,out,2,,,60,2026-12-21T22:16:25.823Z,"ETH above 1,478.1 at 22:30 UTC, 21 Dec"
 82074,above,xyz:CL,82,,,no,2026-12-21T22:30:00.000Z,fox,1,,,60,2026-12-21T22:16:25.823Z,"CL above 82 at 22:30 UTC, 21 Dec"
+82075,above,BTC,44970.39,,,no,2026-12-21T22:25:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-21T22:21:24.045Z,"BTC above 44,970.39 at 22:25 UTC, 21 Dec (Chainlink)"
