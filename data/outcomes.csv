@@ -29019,3 +29019,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 83504,above,xyz:DRAM,40,,,no,2026-12-23T21:00:00.000Z,skew,2,,,90,2026-12-22T21:31:26.807Z,"DRAM above 40 at 21:00 UTC, 23 Dec"
 83505,above,xyz:DRAM,41,,,no,2026-12-23T21:00:00.000Z,skew,2,,,90,2026-12-22T21:31:26.807Z,"DRAM above 41 at 21:00 UTC, 23 Dec"
 83506,above,xyz:DRAM,39,,,no,2026-12-23T21:00:00.000Z,skew,2,,,90,2026-12-22T21:31:26.807Z,"DRAM above 39 at 21:00 UTC, 23 Dec"
+83507,above,BTC,47765.02,,,no,2026-12-22T21:40:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-22T21:36:48.018Z,"BTC above 47,765.02 at 21:40 UTC, 22 Dec (Chainlink)"
