@@ -30088,3 +30088,7 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 84570,above,ETH,1502.7,,,no,2026-12-23T16:45:00.000Z,out,2,,,60,2026-12-23T16:31:25.968Z,"ETH above 1,502.7 at 16:45 UTC, 23 Dec"
 84571,above,HYPE,66.845,,,no,2026-12-23T16:45:00.000Z,out,2,,,60,2026-12-23T16:31:25.968Z,"HYPE above 66.845 at 16:45 UTC, 23 Dec"
 84576,above,BTC,46781.43,,,no,2026-12-23T16:40:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-23T16:36:26.824Z,"BTC above 46,781.43 at 16:40 UTC, 23 Dec (Chainlink)"
+84580,above,BTC,46803.96,,,no,2026-12-23T16:45:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-23T16:41:32.056Z,"BTC above 46,803.96 at 16:45 UTC, 23 Dec (Chainlink)"
+84577,above,ZEC,700,,,no,2026-12-23T21:00:00.000Z,skew,2,,,90,2026-12-23T16:41:32.056Z,"ZEC above 700 at 21:00 UTC, 23 Dec"
+84578,above,ZEC,750,,,no,2026-12-23T21:00:00.000Z,skew,2,,,90,2026-12-23T16:41:32.056Z,"ZEC above 750 at 21:00 UTC, 23 Dec"
+84579,above,ZEC,650,,,no,2026-12-23T21:00:00.000Z,skew,2,,,90,2026-12-23T16:41:32.056Z,"ZEC above 650 at 21:00 UTC, 23 Dec"
