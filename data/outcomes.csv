@@ -38265,3 +38265,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 92979,above,BTC,48385,,,no,2026-12-29T16:00:00.000Z,skew,2,,,90,2026-12-29T15:01:57.286Z,"BTC above 48,385 at 16:00 UTC, 29 Dec"
 92980,above,BTC,48635,,,no,2026-12-29T16:00:00.000Z,skew,2,,,90,2026-12-29T15:01:57.286Z,"BTC above 48,635 at 16:00 UTC, 29 Dec"
 92982,above,xyz:SP500,7412.2,,,no,2026-12-29T16:00:00.000Z,skew,2,,,90,2026-12-29T15:01:57.286Z,"SP500 above 7,412.2 at 16:00 UTC, 29 Dec"
+92983,above,BTC,48319.91,,,no,2026-12-29T15:10:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-29T15:06:34.579Z,"BTC above 48,319.91 at 15:10 UTC, 29 Dec (Chainlink)"
