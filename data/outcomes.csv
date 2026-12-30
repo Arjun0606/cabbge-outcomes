@@ -39212,3 +39212,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 93973,above,ETH,1578.8,,,no,2026-12-30T06:45:00.000Z,out,2,,,60,2026-12-30T06:31:37.177Z,"ETH above 1,578.8 at 06:45 UTC, 30 Dec"
 93974,above,xyz:SKHX,846.41,,,no,2026-12-31T06:30:00.000Z,out,2,,,60,2026-12-30T06:31:37.177Z,"SKHX above 846.41 at 06:30 UTC, 31 Dec"
 93978,above,BTC,48628.29,,,no,2026-12-30T06:40:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-30T06:36:33.622Z,"BTC above 48,628.29 at 06:40 UTC, 30 Dec (Chainlink)"
+93979,above,BTC,48522.39,,,no,2026-12-30T06:45:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-30T06:41:31.226Z,"BTC above 48,522.39 at 06:45 UTC, 30 Dec (Chainlink)"
