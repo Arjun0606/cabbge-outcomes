@@ -39634,3 +39634,8 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 94399,range,BTC,,50000,50500,,2026-12-30T15:00:00.000Z,skew,2,,,90,2026-12-30T14:01:57.699Z,"BTC between 50,000 and 50,500 at 15:00 UTC, 30 Dec"
 94400,range,BTC,,47500,48000,,2026-12-30T15:00:00.000Z,skew,2,,,90,2026-12-30T14:01:57.699Z,"BTC between 47,500 and 48,000 at 15:00 UTC, 30 Dec"
 94401,above,BTC,48803,,,no,2026-12-30T15:00:00.000Z,skew,2,,,90,2026-12-30T14:01:57.699Z,"BTC above 48,803 at 15:00 UTC, 30 Dec"
+94406,above,BTC,48750.56,,,no,2026-12-30T14:10:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-30T14:06:50.373Z,"BTC above 48,750.56 at 14:10 UTC, 30 Dec (Chainlink)"
+94402,above,BTC,48553,,,no,2026-12-30T15:00:00.000Z,skew,2,,,90,2026-12-30T14:06:50.373Z,"BTC above 48,553 at 15:00 UTC, 30 Dec"
+94403,above,BTC,49053,,,no,2026-12-30T15:00:00.000Z,skew,2,,,90,2026-12-30T14:06:50.373Z,"BTC above 49,053 at 15:00 UTC, 30 Dec"
+94404,above,xyz:ANT,153.55,,,no,2026-12-30T15:00:00.000Z,skew,2,,,90,2026-12-30T14:06:50.373Z,"ANT above 153.55 at 15:00 UTC, 30 Dec"
+94405,above,xyz:SP500,7400.42,,,no,2026-12-30T15:00:00.000Z,skew,2,,,90,2026-12-30T14:06:50.373Z,"SP500 above 7,400.42 at 15:00 UTC, 30 Dec"
