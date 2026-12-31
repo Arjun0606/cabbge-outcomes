@@ -41456,3 +41456,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 96244,above,ETH,1586.17,,,no,2026-12-31T20:45:00.000Z,fox,1,https://data.chain.link/streams/eth-usd-twap-60s-streams,,60,2026-12-31T20:31:50.690Z,"ETH above 1,586.17 at 20:45 UTC, 31 Dec (Chainlink)"
 96247,above,HYPE,70.743,,,no,2026-12-31T20:45:00.000Z,out,2,,,60,2026-12-31T20:31:50.690Z,"HYPE above 70.743 at 20:45 UTC, 31 Dec"
 96248,above,ETH,1587.6,,,no,2026-12-31T20:45:00.000Z,out,2,,,60,2026-12-31T20:31:50.690Z,"ETH above 1,587.6 at 20:45 UTC, 31 Dec"
+96252,above,BTC,49201.09,,,no,2026-12-31T20:40:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2026-12-31T20:36:36.815Z,"BTC above 49,201.09 at 20:40 UTC, 31 Dec (Chainlink)"
