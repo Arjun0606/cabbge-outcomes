@@ -43130,3 +43130,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 97948,above,BTC,47855,,,no,2027-01-01T22:45:00.000Z,out,2,,,60,2027-01-01T22:31:31.555Z,"BTC above 47,855 at 22:45 UTC, 1 Jan"
 97952,touch,xyz:CL,82.5,,,,2027-02-01T00:00:00.000Z,out,1,,,3,2027-01-01T22:31:31.555Z,"CL touches 82.5 before 00:00 UTC, 1 Feb"
 97953,above,BTC,47726.61,,,no,2027-01-01T22:40:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-01T22:36:27.109Z,"BTC above 47,726.61 at 22:40 UTC, 1 Jan (Chainlink)"
+97954,above,BTC,47760.51,,,no,2027-01-01T22:45:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-01T22:41:28.629Z,"BTC above 47,760.51 at 22:45 UTC, 1 Jan (Chainlink)"
