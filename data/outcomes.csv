@@ -42563,3 +42563,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 97357,above,BTC,49526,,,no,2027-01-01T15:00:00.000Z,skew,2,,,90,2027-01-01T14:01:29.516Z,"BTC above 49,526 at 15:00 UTC, 1 Jan"
 97358,above,BTC,49276,,,no,2027-01-01T15:00:00.000Z,skew,2,,,90,2027-01-01T14:01:29.516Z,"BTC above 49,276 at 15:00 UTC, 1 Jan"
 97359,above,BTC,49776,,,no,2027-01-01T15:00:00.000Z,skew,2,,,90,2027-01-01T14:01:29.516Z,"BTC above 49,776 at 15:00 UTC, 1 Jan"
+97360,above,BTC,49442,,,no,2027-01-01T14:10:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-01T14:06:29.611Z,"BTC above 49,442 at 14:10 UTC, 1 Jan (Chainlink)"
