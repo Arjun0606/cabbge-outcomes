@@ -42135,3 +42135,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 96924,above,ETH,1598.96,,,no,2027-01-01T06:45:00.000Z,fox,1,https://data.chain.link/streams/eth-usd-twap-60s-streams,,60,2027-01-01T06:31:28.551Z,"ETH above 1,598.96 at 06:45 UTC, 1 Jan (Chainlink)"
 96925,above,BTC,49266.88,,,no,2027-01-01T06:45:00.000Z,fox,1,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-01T06:31:28.551Z,"BTC above 49,266.88 at 06:45 UTC, 1 Jan (Chainlink)"
 96927,above,ETH,1600.2,,,no,2027-01-01T06:45:00.000Z,out,2,,,60,2027-01-01T06:31:28.551Z,"ETH above 1,600.2 at 06:45 UTC, 1 Jan"
+96932,above,BTC,49359.77,,,no,2027-01-01T06:40:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-01T06:36:28.855Z,"BTC above 49,359.77 at 06:40 UTC, 1 Jan (Chainlink)"
