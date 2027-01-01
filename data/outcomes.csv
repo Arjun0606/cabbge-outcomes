@@ -41921,3 +41921,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 96711,above,ETH,1593.4,,,no,2027-01-01T03:00:00.000Z,out,2,,,60,2027-01-01T02:46:44.874Z,"ETH above 1,593.4 at 03:00 UTC, 1 Jan"
 96712,above,HYPE,70.154,,,no,2027-01-01T03:00:00.000Z,out,2,,,60,2027-01-01T02:46:44.874Z,"HYPE above 70.154 at 03:00 UTC, 1 Jan"
 96716,above,BTC,49232.21,,,no,2027-01-01T02:55:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-01T02:51:47.754Z,"BTC above 49,232.21 at 02:55 UTC, 1 Jan (Chainlink)"
+96717,above,BTC,49245.59,,,no,2027-01-01T03:00:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-01T02:56:29.903Z,"BTC above 49,245.59 at 03:00 UTC, 1 Jan (Chainlink)"
