@@ -43140,3 +43140,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 97957,above,ETH,1559.93,,,no,2027-01-01T23:00:00.000Z,fox,1,https://data.chain.link/streams/eth-usd-twap-60s-streams,,60,2027-01-01T22:46:32.936Z,"ETH above 1,559.93 at 23:00 UTC, 1 Jan (Chainlink)"
 97958,above,ETH,1560.8,,,no,2027-01-01T23:00:00.000Z,out,2,,,60,2027-01-01T22:46:32.936Z,"ETH above 1,560.8 at 23:00 UTC, 1 Jan"
 97963,above,BTC,47510.63,,,no,2027-01-01T22:55:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-01T22:51:29.775Z,"BTC above 47,510.63 at 22:55 UTC, 1 Jan (Chainlink)"
+97964,above,BTC,47517.94,,,no,2027-01-01T23:00:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-01T22:56:30.672Z,"BTC above 47,517.94 at 23:00 UTC, 1 Jan (Chainlink)"
