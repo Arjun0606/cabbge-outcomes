@@ -44063,3 +44063,6 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 98944,above,BTC,46694,,,no,2027-01-02T16:00:00.000Z,skew,2,,,90,2027-01-02T15:01:37.158Z,"BTC above 46,694 at 16:00 UTC, 2 Jan"
 98945,above,BTC,46444,,,no,2027-01-02T16:00:00.000Z,skew,2,,,90,2027-01-02T15:01:37.158Z,"BTC above 46,444 at 16:00 UTC, 2 Jan"
 98946,above,BTC,46944,,,no,2027-01-02T16:00:00.000Z,skew,2,,,90,2027-01-02T15:01:37.158Z,"BTC above 46,944 at 16:00 UTC, 2 Jan"
+98947,above,BTC,46700,,,no,2027-01-02T15:10:00.000Z,out,2,,,60,2027-01-02T15:06:33.628Z,"BTC above 46,700 at 15:10 UTC, 2 Jan"
+98948,above,BTC,46668.63,,,no,2027-01-02T15:10:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-02T15:06:33.628Z,"BTC above 46,668.63 at 15:10 UTC, 2 Jan (Chainlink)"
+98949,touch,xyz:SP500,7200,,,,2027-02-01T00:00:00.000Z,out,1,,,3,2027-01-02T15:06:33.628Z,"SP500 touches 7,200 before 00:00 UTC, 1 Feb"
