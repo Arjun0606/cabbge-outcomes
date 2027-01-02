@@ -43874,3 +43874,4 @@ id,kind,underlying,level,low,high,at_level_settles,expiry_utc,venue,fee_multipli
 98752,above,HYPE,68.341,,,no,2027-01-02T12:00:00.000Z,out,2,,,60,2027-01-02T11:46:30.364Z,"HYPE above 68.341 at 12:00 UTC, 2 Jan"
 98756,above,BTC,47085.15,,,no,2027-01-02T11:55:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-02T11:51:45.115Z,"BTC above 47,085.15 at 11:55 UTC, 2 Jan (Chainlink)"
 98757,touch,xyz:CL,92.5,,,,2027-02-01T00:00:00.000Z,out,1,,,3,2027-01-02T11:51:45.115Z,"CL touches 92.5 before 00:00 UTC, 1 Feb"
+98758,above,BTC,47105.06,,,no,2027-01-02T12:00:00.000Z,fox,2,https://data.chain.link/streams/btc-usd-twap-60s-streams,,60,2027-01-02T11:56:31.874Z,"BTC above 47,105.06 at 12:00 UTC, 2 Jan (Chainlink)"
